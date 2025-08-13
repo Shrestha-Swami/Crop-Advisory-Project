@@ -1,0 +1,751 @@
+state,district,crop
+punjab,amritsar,millets
+punjab,amritsar,rice
+punjab,amritsar,turmeric
+punjab,amritsar,jowar
+punjab,amritsar,paddy
+punjab,amritsar,chillies
+punjab,amritsar,wheat
+punjab,amritsar,onion
+punjab,amritsar,soybean
+punjab,amritsar,pulses
+punjab,ludhiana,turmeric
+punjab,ludhiana,barley
+punjab,ludhiana,paddy
+punjab,ludhiana,rice
+punjab,ludhiana,onion
+punjab,ludhiana,pulses
+punjab,ludhiana,wheat
+punjab,ludhiana,millets
+punjab,ludhiana,groundnut
+punjab,ludhiana,soybean
+punjab,jalandhar,turmeric
+punjab,jalandhar,millets
+punjab,jalandhar,sugarcane
+punjab,jalandhar,paddy
+punjab,jalandhar,cotton
+punjab,jalandhar,onion
+punjab,jalandhar,groundnut
+punjab,jalandhar,jowar
+punjab,jalandhar,chillies
+punjab,jalandhar,barley
+punjab,patiala,millets
+punjab,patiala,groundnut
+punjab,patiala,sugarcane
+punjab,patiala,maize
+punjab,patiala,barley
+punjab,patiala,jowar
+punjab,patiala,wheat
+punjab,patiala,chillies
+punjab,patiala,pulses
+punjab,patiala,cotton
+punjab,bathinda,maize
+punjab,bathinda,jowar
+punjab,bathinda,soybean
+punjab,bathinda,chillies
+punjab,bathinda,cotton
+punjab,bathinda,barley
+punjab,bathinda,wheat
+punjab,bathinda,sugarcane
+punjab,bathinda,rice
+punjab,bathinda,paddy
+haryana,ambala,groundnut
+haryana,ambala,onion
+haryana,ambala,jowar
+haryana,ambala,millets
+haryana,ambala,rice
+haryana,ambala,soybean
+haryana,ambala,sugarcane
+haryana,ambala,chillies
+haryana,ambala,barley
+haryana,ambala,cotton
+haryana,hisar,wheat
+haryana,hisar,sugarcane
+haryana,hisar,soybean
+haryana,hisar,groundnut
+haryana,hisar,pulses
+haryana,hisar,barley
+haryana,hisar,paddy
+haryana,hisar,chillies
+haryana,hisar,cotton
+haryana,hisar,rice
+haryana,panipat,groundnut
+haryana,panipat,soybean
+haryana,panipat,chillies
+haryana,panipat,barley
+haryana,panipat,millets
+haryana,panipat,paddy
+haryana,panipat,rice
+haryana,panipat,jowar
+haryana,panipat,pulses
+haryana,panipat,sugarcane
+haryana,karnal,chillies
+haryana,karnal,wheat
+haryana,karnal,jowar
+haryana,karnal,rice
+haryana,karnal,onion
+haryana,karnal,cotton
+haryana,karnal,paddy
+haryana,karnal,millets
+haryana,karnal,maize
+haryana,karnal,pulses
+haryana,rohtak,pulses
+haryana,rohtak,chillies
+haryana,rohtak,maize
+haryana,rohtak,millets
+haryana,rohtak,turmeric
+haryana,rohtak,barley
+haryana,rohtak,onion
+haryana,rohtak,rice
+haryana,rohtak,cotton
+haryana,rohtak,soybean
+uttar pradesh,lucknow,soybean
+uttar pradesh,lucknow,sugarcane
+uttar pradesh,lucknow,cotton
+uttar pradesh,lucknow,millets
+uttar pradesh,lucknow,onion
+uttar pradesh,lucknow,maize
+uttar pradesh,lucknow,turmeric
+uttar pradesh,lucknow,groundnut
+uttar pradesh,lucknow,rice
+uttar pradesh,lucknow,jowar
+uttar pradesh,kanpur,onion
+uttar pradesh,kanpur,chillies
+uttar pradesh,kanpur,maize
+uttar pradesh,kanpur,pulses
+uttar pradesh,kanpur,sugarcane
+uttar pradesh,kanpur,rice
+uttar pradesh,kanpur,soybean
+uttar pradesh,kanpur,groundnut
+uttar pradesh,kanpur,turmeric
+uttar pradesh,kanpur,millets
+uttar pradesh,varanasi,wheat
+uttar pradesh,varanasi,pulses
+uttar pradesh,varanasi,millets
+uttar pradesh,varanasi,chillies
+uttar pradesh,varanasi,barley
+uttar pradesh,varanasi,paddy
+uttar pradesh,varanasi,turmeric
+uttar pradesh,varanasi,jowar
+uttar pradesh,varanasi,soybean
+uttar pradesh,varanasi,cotton
+uttar pradesh,agra,millets
+uttar pradesh,agra,pulses
+uttar pradesh,agra,barley
+uttar pradesh,agra,groundnut
+uttar pradesh,agra,sugarcane
+uttar pradesh,agra,jowar
+uttar pradesh,agra,cotton
+uttar pradesh,agra,rice
+uttar pradesh,agra,chillies
+uttar pradesh,agra,onion
+uttar pradesh,meerut,barley
+uttar pradesh,meerut,sugarcane
+uttar pradesh,meerut,soybean
+uttar pradesh,meerut,paddy
+uttar pradesh,meerut,rice
+uttar pradesh,meerut,wheat
+uttar pradesh,meerut,turmeric
+uttar pradesh,meerut,chillies
+uttar pradesh,meerut,cotton
+uttar pradesh,meerut,onion
+bihar,patna,paddy
+bihar,patna,jowar
+bihar,patna,groundnut
+bihar,patna,chillies
+bihar,patna,rice
+bihar,patna,turmeric
+bihar,patna,barley
+bihar,patna,maize
+bihar,patna,pulses
+bihar,patna,wheat
+bihar,gaya,cotton
+bihar,gaya,onion
+bihar,gaya,maize
+bihar,gaya,wheat
+bihar,gaya,millets
+bihar,gaya,pulses
+bihar,gaya,jowar
+bihar,gaya,sugarcane
+bihar,gaya,paddy
+bihar,gaya,turmeric
+bihar,bhagalpur,rice
+bihar,bhagalpur,onion
+bihar,bhagalpur,turmeric
+bihar,bhagalpur,barley
+bihar,bhagalpur,groundnut
+bihar,bhagalpur,wheat
+bihar,bhagalpur,pulses
+bihar,bhagalpur,sugarcane
+bihar,bhagalpur,jowar
+bihar,bhagalpur,millets
+bihar,muzaffarpur,pulses
+bihar,muzaffarpur,barley
+bihar,muzaffarpur,chillies
+bihar,muzaffarpur,groundnut
+bihar,muzaffarpur,millets
+bihar,muzaffarpur,soybean
+bihar,muzaffarpur,rice
+bihar,muzaffarpur,wheat
+bihar,muzaffarpur,cotton
+bihar,muzaffarpur,paddy
+bihar,darbhanga,turmeric
+bihar,darbhanga,jowar
+bihar,darbhanga,cotton
+bihar,darbhanga,rice
+bihar,darbhanga,onion
+bihar,darbhanga,paddy
+bihar,darbhanga,soybean
+bihar,darbhanga,maize
+bihar,darbhanga,wheat
+bihar,darbhanga,millets
+maharashtra,pune,wheat
+maharashtra,pune,groundnut
+maharashtra,pune,onion
+maharashtra,pune,rice
+maharashtra,pune,chillies
+maharashtra,pune,soybean
+maharashtra,pune,jowar
+maharashtra,pune,pulses
+maharashtra,pune,millets
+maharashtra,pune,paddy
+maharashtra,nagpur,cotton
+maharashtra,nagpur,millets
+maharashtra,nagpur,rice
+maharashtra,nagpur,jowar
+maharashtra,nagpur,sugarcane
+maharashtra,nagpur,barley
+maharashtra,nagpur,soybean
+maharashtra,nagpur,pulses
+maharashtra,nagpur,wheat
+maharashtra,nagpur,turmeric
+maharashtra,nashik,millets
+maharashtra,nashik,rice
+maharashtra,nashik,jowar
+maharashtra,nashik,maize
+maharashtra,nashik,sugarcane
+maharashtra,nashik,chillies
+maharashtra,nashik,wheat
+maharashtra,nashik,soybean
+maharashtra,nashik,groundnut
+maharashtra,nashik,cotton
+maharashtra,aurangabad,turmeric
+maharashtra,aurangabad,maize
+maharashtra,aurangabad,jowar
+maharashtra,aurangabad,groundnut
+maharashtra,aurangabad,millets
+maharashtra,aurangabad,paddy
+maharashtra,aurangabad,cotton
+maharashtra,aurangabad,wheat
+maharashtra,aurangabad,onion
+maharashtra,aurangabad,barley
+maharashtra,kolhapur,onion
+maharashtra,kolhapur,rice
+maharashtra,kolhapur,barley
+maharashtra,kolhapur,groundnut
+maharashtra,kolhapur,cotton
+maharashtra,kolhapur,soybean
+maharashtra,kolhapur,maize
+maharashtra,kolhapur,turmeric
+maharashtra,kolhapur,sugarcane
+maharashtra,kolhapur,jowar
+madhya pradesh,bhopal,millets
+madhya pradesh,bhopal,cotton
+madhya pradesh,bhopal,paddy
+madhya pradesh,bhopal,soybean
+madhya pradesh,bhopal,onion
+madhya pradesh,bhopal,pulses
+madhya pradesh,bhopal,sugarcane
+madhya pradesh,bhopal,groundnut
+madhya pradesh,bhopal,barley
+madhya pradesh,bhopal,rice
+madhya pradesh,indore,soybean
+madhya pradesh,indore,rice
+madhya pradesh,indore,paddy
+madhya pradesh,indore,onion
+madhya pradesh,indore,chillies
+madhya pradesh,indore,cotton
+madhya pradesh,indore,maize
+madhya pradesh,indore,millets
+madhya pradesh,indore,pulses
+madhya pradesh,indore,wheat
+madhya pradesh,gwalior,paddy
+madhya pradesh,gwalior,jowar
+madhya pradesh,gwalior,cotton
+madhya pradesh,gwalior,sugarcane
+madhya pradesh,gwalior,rice
+madhya pradesh,gwalior,turmeric
+madhya pradesh,gwalior,millets
+madhya pradesh,gwalior,chillies
+madhya pradesh,gwalior,onion
+madhya pradesh,gwalior,wheat
+madhya pradesh,jabalpur,barley
+madhya pradesh,jabalpur,onion
+madhya pradesh,jabalpur,rice
+madhya pradesh,jabalpur,turmeric
+madhya pradesh,jabalpur,paddy
+madhya pradesh,jabalpur,groundnut
+madhya pradesh,jabalpur,pulses
+madhya pradesh,jabalpur,jowar
+madhya pradesh,jabalpur,maize
+madhya pradesh,jabalpur,wheat
+madhya pradesh,ujjain,rice
+madhya pradesh,ujjain,barley
+madhya pradesh,ujjain,wheat
+madhya pradesh,ujjain,paddy
+madhya pradesh,ujjain,turmeric
+madhya pradesh,ujjain,millets
+madhya pradesh,ujjain,chillies
+madhya pradesh,ujjain,sugarcane
+madhya pradesh,ujjain,onion
+madhya pradesh,ujjain,soybean
+rajasthan,jaipur,soybean
+rajasthan,jaipur,millets
+rajasthan,jaipur,wheat
+rajasthan,jaipur,paddy
+rajasthan,jaipur,jowar
+rajasthan,jaipur,chillies
+rajasthan,jaipur,maize
+rajasthan,jaipur,rice
+rajasthan,jaipur,barley
+rajasthan,jaipur,sugarcane
+rajasthan,jodhpur,paddy
+rajasthan,jodhpur,jowar
+rajasthan,jodhpur,rice
+rajasthan,jodhpur,pulses
+rajasthan,jodhpur,chillies
+rajasthan,jodhpur,onion
+rajasthan,jodhpur,soybean
+rajasthan,jodhpur,cotton
+rajasthan,jodhpur,barley
+rajasthan,jodhpur,millets
+rajasthan,udaipur,cotton
+rajasthan,udaipur,rice
+rajasthan,udaipur,wheat
+rajasthan,udaipur,millets
+rajasthan,udaipur,turmeric
+rajasthan,udaipur,pulses
+rajasthan,udaipur,maize
+rajasthan,udaipur,chillies
+rajasthan,udaipur,soybean
+rajasthan,udaipur,onion
+rajasthan,ajmer,rice
+rajasthan,ajmer,cotton
+rajasthan,ajmer,onion
+rajasthan,ajmer,barley
+rajasthan,ajmer,chillies
+rajasthan,ajmer,wheat
+rajasthan,ajmer,jowar
+rajasthan,ajmer,sugarcane
+rajasthan,ajmer,maize
+rajasthan,ajmer,turmeric
+rajasthan,kota,turmeric
+rajasthan,kota,cotton
+rajasthan,kota,jowar
+rajasthan,kota,chillies
+rajasthan,kota,paddy
+rajasthan,kota,wheat
+rajasthan,kota,onion
+rajasthan,kota,groundnut
+rajasthan,kota,maize
+rajasthan,kota,millets
+gujarat,ahmedabad,chillies
+gujarat,ahmedabad,sugarcane
+gujarat,ahmedabad,onion
+gujarat,ahmedabad,turmeric
+gujarat,ahmedabad,maize
+gujarat,ahmedabad,wheat
+gujarat,ahmedabad,paddy
+gujarat,ahmedabad,pulses
+gujarat,ahmedabad,jowar
+gujarat,ahmedabad,millets
+gujarat,surat,chillies
+gujarat,surat,groundnut
+gujarat,surat,pulses
+gujarat,surat,sugarcane
+gujarat,surat,maize
+gujarat,surat,paddy
+gujarat,surat,wheat
+gujarat,surat,soybean
+gujarat,surat,millets
+gujarat,surat,rice
+gujarat,rajkot,pulses
+gujarat,rajkot,wheat
+gujarat,rajkot,chillies
+gujarat,rajkot,rice
+gujarat,rajkot,jowar
+gujarat,rajkot,maize
+gujarat,rajkot,onion
+gujarat,rajkot,groundnut
+gujarat,rajkot,turmeric
+gujarat,rajkot,paddy
+gujarat,vadodara,millets
+gujarat,vadodara,paddy
+gujarat,vadodara,soybean
+gujarat,vadodara,rice
+gujarat,vadodara,maize
+gujarat,vadodara,wheat
+gujarat,vadodara,barley
+gujarat,vadodara,groundnut
+gujarat,vadodara,turmeric
+gujarat,vadodara,pulses
+gujarat,bhavnagar,soybean
+gujarat,bhavnagar,onion
+gujarat,bhavnagar,wheat
+gujarat,bhavnagar,millets
+gujarat,bhavnagar,pulses
+gujarat,bhavnagar,turmeric
+gujarat,bhavnagar,maize
+gujarat,bhavnagar,cotton
+gujarat,bhavnagar,groundnut
+gujarat,bhavnagar,rice
+west bengal,kolkata,soybean
+west bengal,kolkata,paddy
+west bengal,kolkata,sugarcane
+west bengal,kolkata,groundnut
+west bengal,kolkata,onion
+west bengal,kolkata,jowar
+west bengal,kolkata,chillies
+west bengal,kolkata,pulses
+west bengal,kolkata,wheat
+west bengal,kolkata,turmeric
+west bengal,howrah,sugarcane
+west bengal,howrah,pulses
+west bengal,howrah,wheat
+west bengal,howrah,paddy
+west bengal,howrah,cotton
+west bengal,howrah,millets
+west bengal,howrah,jowar
+west bengal,howrah,turmeric
+west bengal,howrah,chillies
+west bengal,howrah,maize
+west bengal,durgapur,onion
+west bengal,durgapur,cotton
+west bengal,durgapur,sugarcane
+west bengal,durgapur,jowar
+west bengal,durgapur,rice
+west bengal,durgapur,soybean
+west bengal,durgapur,millets
+west bengal,durgapur,turmeric
+west bengal,durgapur,groundnut
+west bengal,durgapur,paddy
+west bengal,siliguri,millets
+west bengal,siliguri,maize
+west bengal,siliguri,onion
+west bengal,siliguri,rice
+west bengal,siliguri,cotton
+west bengal,siliguri,wheat
+west bengal,siliguri,barley
+west bengal,siliguri,pulses
+west bengal,siliguri,jowar
+west bengal,siliguri,soybean
+west bengal,asansol,jowar
+west bengal,asansol,pulses
+west bengal,asansol,millets
+west bengal,asansol,cotton
+west bengal,asansol,chillies
+west bengal,asansol,sugarcane
+west bengal,asansol,groundnut
+west bengal,asansol,wheat
+west bengal,asansol,rice
+west bengal,asansol,barley
+odisha,bhubaneswar,maize
+odisha,bhubaneswar,wheat
+odisha,bhubaneswar,chillies
+odisha,bhubaneswar,barley
+odisha,bhubaneswar,cotton
+odisha,bhubaneswar,turmeric
+odisha,bhubaneswar,soybean
+odisha,bhubaneswar,jowar
+odisha,bhubaneswar,onion
+odisha,bhubaneswar,rice
+odisha,cuttack,chillies
+odisha,cuttack,jowar
+odisha,cuttack,turmeric
+odisha,cuttack,wheat
+odisha,cuttack,sugarcane
+odisha,cuttack,onion
+odisha,cuttack,paddy
+odisha,cuttack,cotton
+odisha,cuttack,barley
+odisha,cuttack,pulses
+odisha,rourkela,paddy
+odisha,rourkela,barley
+odisha,rourkela,turmeric
+odisha,rourkela,millets
+odisha,rourkela,wheat
+odisha,rourkela,sugarcane
+odisha,rourkela,jowar
+odisha,rourkela,rice
+odisha,rourkela,soybean
+odisha,rourkela,pulses
+odisha,puri,paddy
+odisha,puri,wheat
+odisha,puri,pulses
+odisha,puri,groundnut
+odisha,puri,sugarcane
+odisha,puri,millets
+odisha,puri,jowar
+odisha,puri,barley
+odisha,puri,rice
+odisha,puri,maize
+odisha,sambalpur,jowar
+odisha,sambalpur,paddy
+odisha,sambalpur,groundnut
+odisha,sambalpur,maize
+odisha,sambalpur,millets
+odisha,sambalpur,turmeric
+odisha,sambalpur,wheat
+odisha,sambalpur,pulses
+odisha,sambalpur,cotton
+odisha,sambalpur,rice
+tamil nadu,chennai,chillies
+tamil nadu,chennai,jowar
+tamil nadu,chennai,paddy
+tamil nadu,chennai,cotton
+tamil nadu,chennai,rice
+tamil nadu,chennai,pulses
+tamil nadu,chennai,barley
+tamil nadu,chennai,soybean
+tamil nadu,chennai,millets
+tamil nadu,chennai,maize
+tamil nadu,madurai,pulses
+tamil nadu,madurai,paddy
+tamil nadu,madurai,rice
+tamil nadu,madurai,wheat
+tamil nadu,madurai,barley
+tamil nadu,madurai,cotton
+tamil nadu,madurai,chillies
+tamil nadu,madurai,jowar
+tamil nadu,madurai,soybean
+tamil nadu,madurai,turmeric
+tamil nadu,coimbatore,pulses
+tamil nadu,coimbatore,paddy
+tamil nadu,coimbatore,rice
+tamil nadu,coimbatore,millets
+tamil nadu,coimbatore,cotton
+tamil nadu,coimbatore,turmeric
+tamil nadu,coimbatore,jowar
+tamil nadu,coimbatore,chillies
+tamil nadu,coimbatore,barley
+tamil nadu,coimbatore,onion
+tamil nadu,salem,turmeric
+tamil nadu,salem,rice
+tamil nadu,salem,sugarcane
+tamil nadu,salem,chillies
+tamil nadu,salem,onion
+tamil nadu,salem,millets
+tamil nadu,salem,maize
+tamil nadu,salem,paddy
+tamil nadu,salem,barley
+tamil nadu,salem,groundnut
+tamil nadu,tirunelveli,chillies
+tamil nadu,tirunelveli,onion
+tamil nadu,tirunelveli,wheat
+tamil nadu,tirunelveli,soybean
+tamil nadu,tirunelveli,rice
+tamil nadu,tirunelveli,groundnut
+tamil nadu,tirunelveli,sugarcane
+tamil nadu,tirunelveli,jowar
+tamil nadu,tirunelveli,millets
+tamil nadu,tirunelveli,maize
+andhra pradesh,visakhapatnam,chillies
+andhra pradesh,visakhapatnam,wheat
+andhra pradesh,visakhapatnam,soybean
+andhra pradesh,visakhapatnam,barley
+andhra pradesh,visakhapatnam,maize
+andhra pradesh,visakhapatnam,turmeric
+andhra pradesh,visakhapatnam,rice
+andhra pradesh,visakhapatnam,cotton
+andhra pradesh,visakhapatnam,jowar
+andhra pradesh,visakhapatnam,groundnut
+andhra pradesh,vijayawada,turmeric
+andhra pradesh,vijayawada,groundnut
+andhra pradesh,vijayawada,barley
+andhra pradesh,vijayawada,jowar
+andhra pradesh,vijayawada,onion
+andhra pradesh,vijayawada,maize
+andhra pradesh,vijayawada,sugarcane
+andhra pradesh,vijayawada,chillies
+andhra pradesh,vijayawada,cotton
+andhra pradesh,vijayawada,millets
+andhra pradesh,guntur,groundnut
+andhra pradesh,guntur,chillies
+andhra pradesh,guntur,millets
+andhra pradesh,guntur,pulses
+andhra pradesh,guntur,rice
+andhra pradesh,guntur,wheat
+andhra pradesh,guntur,jowar
+andhra pradesh,guntur,maize
+andhra pradesh,guntur,cotton
+andhra pradesh,guntur,barley
+andhra pradesh,kurnool,groundnut
+andhra pradesh,kurnool,millets
+andhra pradesh,kurnool,onion
+andhra pradesh,kurnool,barley
+andhra pradesh,kurnool,cotton
+andhra pradesh,kurnool,turmeric
+andhra pradesh,kurnool,soybean
+andhra pradesh,kurnool,rice
+andhra pradesh,kurnool,jowar
+andhra pradesh,kurnool,sugarcane
+andhra pradesh,tirupati,paddy
+andhra pradesh,tirupati,sugarcane
+andhra pradesh,tirupati,soybean
+andhra pradesh,tirupati,pulses
+andhra pradesh,tirupati,barley
+andhra pradesh,tirupati,millets
+andhra pradesh,tirupati,maize
+andhra pradesh,tirupati,cotton
+andhra pradesh,tirupati,turmeric
+andhra pradesh,tirupati,groundnut
+karnataka,bengaluru,maize
+karnataka,bengaluru,onion
+karnataka,bengaluru,groundnut
+karnataka,bengaluru,soybean
+karnataka,bengaluru,pulses
+karnataka,bengaluru,millets
+karnataka,bengaluru,paddy
+karnataka,bengaluru,turmeric
+karnataka,bengaluru,rice
+karnataka,bengaluru,chillies
+karnataka,mysuru,maize
+karnataka,mysuru,sugarcane
+karnataka,mysuru,soybean
+karnataka,mysuru,millets
+karnataka,mysuru,rice
+karnataka,mysuru,onion
+karnataka,mysuru,jowar
+karnataka,mysuru,turmeric
+karnataka,mysuru,barley
+karnataka,mysuru,groundnut
+karnataka,hubli,maize
+karnataka,hubli,millets
+karnataka,hubli,wheat
+karnataka,hubli,groundnut
+karnataka,hubli,chillies
+karnataka,hubli,sugarcane
+karnataka,hubli,cotton
+karnataka,hubli,soybean
+karnataka,hubli,rice
+karnataka,hubli,paddy
+karnataka,mangalore,rice
+karnataka,mangalore,soybean
+karnataka,mangalore,jowar
+karnataka,mangalore,turmeric
+karnataka,mangalore,cotton
+karnataka,mangalore,maize
+karnataka,mangalore,millets
+karnataka,mangalore,groundnut
+karnataka,mangalore,barley
+karnataka,mangalore,wheat
+karnataka,belagavi,onion
+karnataka,belagavi,wheat
+karnataka,belagavi,maize
+karnataka,belagavi,millets
+karnataka,belagavi,paddy
+karnataka,belagavi,soybean
+karnataka,belagavi,rice
+karnataka,belagavi,groundnut
+karnataka,belagavi,barley
+karnataka,belagavi,sugarcane
+kerala,thiruvananthapuram,maize
+kerala,thiruvananthapuram,turmeric
+kerala,thiruvananthapuram,sugarcane
+kerala,thiruvananthapuram,wheat
+kerala,thiruvananthapuram,chillies
+kerala,thiruvananthapuram,paddy
+kerala,thiruvananthapuram,jowar
+kerala,thiruvananthapuram,barley
+kerala,thiruvananthapuram,pulses
+kerala,thiruvananthapuram,millets
+kerala,kochi,jowar
+kerala,kochi,sugarcane
+kerala,kochi,rice
+kerala,kochi,maize
+kerala,kochi,millets
+kerala,kochi,chillies
+kerala,kochi,groundnut
+kerala,kochi,onion
+kerala,kochi,barley
+kerala,kochi,turmeric
+kerala,kozhikode,pulses
+kerala,kozhikode,soybean
+kerala,kozhikode,cotton
+kerala,kozhikode,sugarcane
+kerala,kozhikode,wheat
+kerala,kozhikode,groundnut
+kerala,kozhikode,paddy
+kerala,kozhikode,rice
+kerala,kozhikode,onion
+kerala,kozhikode,maize
+kerala,thrissur,cotton
+kerala,thrissur,sugarcane
+kerala,thrissur,chillies
+kerala,thrissur,onion
+kerala,thrissur,groundnut
+kerala,thrissur,rice
+kerala,thrissur,millets
+kerala,thrissur,turmeric
+kerala,thrissur,jowar
+kerala,thrissur,barley
+kerala,alappuzha,chillies
+kerala,alappuzha,groundnut
+kerala,alappuzha,millets
+kerala,alappuzha,pulses
+kerala,alappuzha,wheat
+kerala,alappuzha,jowar
+kerala,alappuzha,barley
+kerala,alappuzha,turmeric
+kerala,alappuzha,maize
+kerala,alappuzha,rice
+telangana,hyderabad,rice
+telangana,hyderabad,turmeric
+telangana,hyderabad,jowar
+telangana,hyderabad,pulses
+telangana,hyderabad,sugarcane
+telangana,hyderabad,chillies
+telangana,hyderabad,millets
+telangana,hyderabad,cotton
+telangana,hyderabad,barley
+telangana,hyderabad,soybean
+telangana,warangal,rice
+telangana,warangal,turmeric
+telangana,warangal,cotton
+telangana,warangal,sugarcane
+telangana,warangal,pulses
+telangana,warangal,onion
+telangana,warangal,barley
+telangana,warangal,wheat
+telangana,warangal,jowar
+telangana,warangal,soybean
+telangana,nizamabad,paddy
+telangana,nizamabad,turmeric
+telangana,nizamabad,onion
+telangana,nizamabad,groundnut
+telangana,nizamabad,maize
+telangana,nizamabad,pulses
+telangana,nizamabad,rice
+telangana,nizamabad,sugarcane
+telangana,nizamabad,soybean
+telangana,nizamabad,wheat
+telangana,karimnagar,chillies
+telangana,karimnagar,cotton
+telangana,karimnagar,barley
+telangana,karimnagar,turmeric
+telangana,karimnagar,soybean
+telangana,karimnagar,millets
+telangana,karimnagar,paddy
+telangana,karimnagar,pulses
+telangana,karimnagar,groundnut
+telangana,karimnagar,maize
+telangana,khammam,maize
+telangana,khammam,rice
+telangana,khammam,sugarcane
+telangana,khammam,millets
+telangana,khammam,chillies
+telangana,khammam,onion
+telangana,khammam,barley
+telangana,khammam,paddy
+telangana,khammam,cotton
+telangana,khammam,turmeric

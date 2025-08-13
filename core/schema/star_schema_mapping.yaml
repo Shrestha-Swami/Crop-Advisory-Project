@@ -1,0 +1,404 @@
+dimensions:
+  crop_dim:
+    source_file: "./data/processed/crop_requirements_cleaned.csv"
+    surrogate_key: "crop_id"
+    columns:
+      crop: "crop"
+      season: "season"
+      temp_min_c: "temp_min_c"
+      temp_max_c: "temp_max_c"
+      rainfall_min_mm: "rainfall_min_mm"
+      rainfall_max_mm: "rainfall_max_mm"
+      soil_type: "soil_type"
+      pH_min: "pH_min"
+      pH_max: "pH_max"
+    column_types:
+      crop: Utf8
+      season: Utf8
+      temp_min_c: Float32
+      temp_max_c: Float32
+      rainfall_min_mm: Float32
+      rainfall_max_mm: Float32
+      soil_type: Utf8
+      pH_min: Float32
+      pH_max: Float32
+
+  crop_additional_dim:
+    source_file: "./data/processed/crop_requirements_cleaned.csv"
+    surrogate_key: "crop_extra_id"
+    columns:
+      crop: "crop"
+      water_req_liters_per_acre: "water_req_liters_per_acre"
+      growth_duration_days: "growth_duration_days"
+      fertilizer_npk_ratio: "fertilizer_npk_ratio"
+      irrigation_method: "irrigation_method"
+    column_types:
+      crop: Utf8
+      water_req_liters_per_acre: Float32
+      growth_duration_days: Int32
+      fertilizer_npk_ratio: Utf8
+      irrigation_method: Utf8
+
+  soil_dim:
+    source_file: "./data/processed/soil_data_cleaned.csv"
+    surrogate_key: "soil_id"
+    columns:
+      state: "state"
+      district: "district"
+      soil_type: "soil_type"
+      pH_min: "pH_min"
+      pH_max: "pH_max"
+      organic_matter_min: "organic_matter_min"
+    column_types:
+      state: Utf8
+      district: Utf8
+      soil_type: Utf8
+      pH_min: Float32
+      pH_max: Float32
+      organic_matter_min: Float32
+
+  weather_dim:
+    source_file: "./data/processed/weather_data_cleaned.csv"
+    surrogate_key: "weather_id"
+    columns:
+      state: "state"
+      district: "district"
+      year: "year"
+      month: "month"
+      avg_temp_c: "avg_temp_c"
+      rainfall_mm: "rainfall_mm"
+    column_types:
+      state: Utf8
+      district: Utf8
+      year: Int32
+      month: Utf8
+      avg_temp_c: Float32
+      rainfall_mm: Float32
+
+  water_dim:
+    source_file: "./data/processed/water_availability_irrigation_2015_2025_cleaned.csv"
+    surrogate_key: "water_id"
+    columns:
+      year: "year"
+      season: "season"
+      state: "state"
+      district: "district"
+      crop: "crop"
+      groundwater_level_m: "groundwater_level_m"
+      canal_availability_percent: "canal_availability_percent"
+      irrigation_method_used: "irrigation_method_used"
+      available_water_mcm: "available_water_mcm"
+    column_types:
+      year: Int32
+      season: Utf8
+      state: Utf8
+      district: Utf8
+      crop: Utf8
+      groundwater_level_m: Float32
+      canal_availability_percent: Float32
+      irrigation_method_used: Utf8
+      available_water_mcm: Float32
+
+  market_demand_dim:
+    source_file: "./data/processed/market_demand_buyer_preferences_2015_2025_cleaned.csv"
+    surrogate_key: "market_demand_id"
+    columns:
+      year: "year"
+      season: "season"
+      state: "state"
+      district: "district"
+      crop: "crop"
+      demand_index: "demand_index"
+    column_types:
+      year: Int32
+      season: Utf8
+      state: Utf8
+      district: Utf8
+      crop: Utf8
+      demand_index: Float32
+
+  pest_incidence_dim:
+    source_file: "./data/processed/pest_incidence_weather_correlation_2015_2025_cleaned.csv"
+    surrogate_key: "pest_id"
+    columns:
+      year: "year"
+      season: "season"
+      state: "state"
+      district: "district"
+      crop: "crop"
+      avg_temp_c: "avg_temp_c"
+      avg_rainfall_mm: "avg_rainfall_mm"
+      avg_humidity_percent: "avg_humidity_percent"
+      pest_type: "pest_type"
+      pest_incidence_level: "pest_incidence_level"
+    column_types:
+      year: Int32
+      season: Utf8
+      state: Utf8
+      district: Utf8
+      crop: Utf8
+      avg_temp_c: Float32
+      avg_rainfall_mm: Float32
+      avg_humidity_percent: Float32
+      pest_type: Utf8
+      pest_incidence_level: Utf8
+
+  infrastructure_dim:
+    source_file: "./data/processed/market_infrastructure_2020_2025_cleaned.csv"
+    surrogate_key: "infra_id"
+    columns:
+      state: "state"
+      district: "district"
+      mandi_distance_km: "mandi_distance_km"
+      transport_rating: "transport_rating"
+      transport_category: "transport_category"
+      storage_availability: "storage_availability"
+      storage_availability_tonnes: "storage_availability_tonnes"
+    column_types:
+      state: Utf8
+      district: Utf8
+      mandi_distance_km: Float32
+      transport_rating: Int32
+      transport_category: Utf8
+      storage_availability: Utf8
+      storage_availability_tonnes: Float32
+
+  farming_mode_dim:
+    source_file: "./data/processed/production_data_cleaned.csv"
+    surrogate_key: "farming_mode_id"
+    columns:
+      mode_of_farming: "mode_of_farming"
+    column_types:
+      mode_of_farming: Utf8
+
+  location_dim:
+    source_file: "./data/star_schema/location_dim.csv"
+    surrogate_key: "location_id"
+    columns:
+      state: "state"
+      district: "district"
+    column_types:
+      state: Utf8
+      district: Utf8
+
+  season_dim:
+    source_file: "./data/processed/production_data_cleaned.csv"
+    surrogate_key: "season_id"
+    columns:
+      season: "season"
+    column_types:
+      season: Utf8
+
+  time_dim:
+    source_file: "./data/star_schema/time_dim.csv"
+    surrogate_key: "time_id"
+    columns:
+      year: "year"
+      quarter: "quarter"
+      quarter_start_date: "quarter_start_date"
+      quarter_end_date: "quarter_end_date"
+      month: "month"
+      month_no: "month_no"
+      month_start_date: "month_start_date"
+      month_end_date: "month_end_date"
+      week_no: "week_no"
+      week_year: "week_year"
+      weekday: "weekday"
+    column_types:
+      year: Int32
+      quarter: Utf8
+      quarter_start_date: Utf8
+      quarter_end_date: Utf8
+      month: Utf8
+      month_no: Int32
+      month_start_date: Utf8
+      month_end_date: Utf8
+      week_no: Int32
+      week_year: Int32
+      weekday: Utf8
+    export_csv_for_bi: true
+
+facts:
+  crop_production_fact:
+    source_file: "./data/processed/production_data_cleaned.csv"
+    surrogate_key: "production_fact_id"
+    dimension_references:
+      crop_dim:
+        join_on:
+          crop: "crop"
+          season: "season"
+      crop_additional_dim:
+        join_on:
+          crop: "crop"
+      soil_dim:
+        join_on:
+          state: "state"
+          district: "district"
+      weather_dim:
+        join_on:
+          state: "state"
+          district: "district"
+          year: "year"
+          month: "month"
+      water_dim:
+        join_on:
+          year: "year"
+          season: "season"
+          state: "state"
+          district: "district"
+          crop: "crop"
+      market_demand_dim:
+        join_on:
+          year: "year"
+          season: "season"
+          state: "state"
+          district: "district"
+          crop: "crop"
+      pest_incidence_dim:
+        join_on:
+          year: "year"
+          season: "season"
+          state: "state"
+          district: "district"
+          crop: "crop"
+      infrastructure_dim:
+        join_on:
+          state: "state"
+          district: "district"
+      location_dim:
+        join_on:
+          state: "state"
+          district: "district"
+      time_dim:
+        join_on:
+          year: "year"
+          month: "month"
+      farming_mode_dim:
+        join_on:
+          mode_of_farming: "mode_of_farming"
+    columns:
+      area_hectares: "area_acres"
+      production_tonnes: "production_tonnes"
+      yield_tonnes_per_hectare: "yield_kg_per_acre"
+    column_types:
+      area_hectares: Float32
+      production_tonnes: Float32
+      yield_tonnes_per_hectare: Float32
+
+  market_analysis_fact:
+    source_file: "./data/processed/market_price_monthly_trend_cleaned.csv"
+    surrogate_key: "market_fact_id"
+    dimension_references:
+      crop_dim:
+        join_on:
+          crop: crop
+      location_dim:
+        join_on:
+          state: state
+          district: district
+      season_dim:
+        join_on:
+          season: season
+      time_dim:
+        join_on:
+          year: year
+          month: month
+      market_demand_dim:
+        join_on:
+          state: state
+          district: district
+          crop: crop
+          season: season
+          year: year
+    columns:
+      mandi_name: mandi_name
+      min_price: min_price
+      max_price: max_price
+      price: price
+    column_types:
+      mandi_name: Utf8
+      min_price: Float32
+      max_price: Float32
+      price: Float32
+
+  water_usage_fact:
+    source_file: "./data/processed/water_availability_irrigation_2015_2025_cleaned.csv"
+    surrogate_key: "water_usage_fact_id"
+    dimension_references:
+      water_dim:
+        join_on:
+          year: "year"
+          season: "season"
+          state: "state"
+          district: "district"
+          crop: "crop"
+      location_dim:
+        join_on:
+          state: "state"
+          district: "district"
+      season_dim:
+        join_on:
+          season: "season"
+      time_dim:
+        join_on:
+          year: "year"
+    columns:
+      groundwater_level_m: "groundwater_level_m"
+      canal_availability_percent: "canal_availability_percent"
+      irrigation_method_used: "irrigation_method_used"
+      available_water_mcm: "available_water_mcm"
+    column_types:
+      groundwater_level_m: Float32
+      canal_availability_percent: Float32
+      irrigation_method_used: Utf8
+      available_water_mcm: Float32
+
+  pest_impact_fact:
+    source_file: "./data/processed/pest_data_cleaned.csv"
+    surrogate_key: "pest_fact_id"
+    dimension_references:
+      crop_dim:
+        join_on:
+          crop: "crop"
+      season_dim:
+        join_on:
+          season: "season"
+    columns:
+      common_pests: "common_pests"
+      control_methods: "control_methods"
+      prevention_steps: "prevention_steps"
+    column_types:
+      common_pests: Utf8
+      control_methods: Utf8
+      prevention_steps: Utf8
+
+  infrastructure_utilization_fact:
+    source_file: "./data/processed/market_infrastructure_2020_2025_cleaned.csv"
+    surrogate_key: "infra_fact_id"
+    dimension_references:
+      infrastructure_dim:
+        join_on:
+          state: "state"
+          district: "district"
+      location_dim:
+        join_on:
+          state: "state"
+          district: "district"
+      season_dim:
+        join_on:
+          season: "season"
+      time_dim:
+        join_on:
+          year: "year"
+    columns:
+      mandi_distance_km: "mandi_distance_km"
+      transport_rating: "transport_rating"
+      transport_category: "transport_category"
+      storage_availability: "storage_availability"
+      storage_availability_tonnes: "storage_availability_tonnes"
+    column_types:
+      mandi_distance_km: Float32
+      transport_rating: Int32
+      transport_category: Utf8
+      storage_availability: Utf8
+      storage_availability_tonnes: Float32

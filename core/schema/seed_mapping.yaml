@@ -1,0 +1,62 @@
+# Maps CSV output files to ORM model classes and options
+# Only include tables you want to seed from star schema
+tables:
+  crop_dim:
+    model: "DimCrop"
+    source_file: "crop_dim.csv"
+
+  crop_additional_dim:
+    model: "DimCropAdditional"
+    source_file: "crop_additional_dim.csv"
+
+  soil_dim:
+    model: "DimSoil"
+    source_file: "soil_dim.csv"
+
+  weather_dim:
+    model: "DimWeather"
+    source_file: "weather_dim.csv"
+
+  water_dim:
+    model: "DimWater"
+    source_file: "water_dim.csv"
+
+  market_demand_dim:
+    model: "DimMarket"
+    source_file: "market_demand_dim.csv"
+
+  pest_incidence_dim:
+    model: "DimPest"
+    source_file: "pest_incidence_dim.csv"
+
+  infrastructure_dim:
+    model: "DimInfrastructure"
+    source_file: "infrastructure_dim.csv"
+
+  crop_production_fact:
+    model: "FactCropProduction"
+    source_file: "crop_production_fact.csv"
+
+  market_analysis_fact:
+    model: "FactMarketAnalysis"
+    source_file: "market_analysis_fact.csv"
+
+  water_usage_fact:
+    model: "FactWaterUsage"
+    source_file: "water_usage_fact.csv"
+
+  pest_impact_fact:
+    model: "FactPestImpact"
+    source_file: "pest_impact_fact.csv"
+
+  infrastructure_utilization_fact:
+    model: "FactInfrastructureUtilization"
+    source_file: "infrastructure_utilization_fact.csv"
+
+  time_dim:
+    model: "DimTime"
+    source_file: "time_dim.csv"
+
+  location_dim:
+    model: "DimLocation"
+    source_file: "location_dim.csv"

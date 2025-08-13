@@ -1,0 +1,407 @@
+market_price:
+  required_fields:
+    crop:
+      - crop
+      - crop_name
+      - cropType
+      - cropName
+    location:
+      - location
+      - district
+      - region
+      - place
+      - area
+    month:
+      - month
+      - harvest_month
+      - harvestMonth
+    price:
+      - modal_price
+      - mandi_price
+      - market_price
+      - price
+      - market_price_zone
+    season:
+      - season
+      - season_period
+      - crop_season
+    year:
+      - year
+      - farming_year
+
+market_price_monthly_trend:
+  fields:
+    state:
+      - state
+      - state_name
+      - region_state
+    district:
+      - district
+      - district_name
+      - region
+    mandi_name:
+      - mandi_name
+      - mandi
+      - market
+    crop:
+      - crop
+      - crop_name
+    year:
+      - year
+    month:
+      - month
+      - harvest_month
+    season:
+      - season
+    price:
+      - modal_price
+      - price
+      - market_price
+  required_fields:
+    state: []
+    district: []
+    mandi_name: []
+    crop: []
+    year: []
+    month: []
+    season: []
+    price: []
+
+market_price_seasonal_trend:
+  fields:
+    state:
+      - state
+      - state_name
+      - region_state
+    district:
+      - district
+      - district_name
+      - region
+    mandi_name:
+      - mandi_name
+      - mandi
+      - market
+    crop:
+      - crop
+      - crop_name
+    year:
+      - year
+    season:
+      - season
+    avg_min_price:
+      - avg_min_price
+      - average_min_price
+    avg_max_price:
+      - avg_max_price
+      - average_max_price
+    price:
+      - avg_modal_price
+      - average_modal_price
+  required_fields:
+    state: []
+    district: []
+    mandi_name: []
+    crop: []
+    year: []
+    season: []
+    avg_min_price: []
+    avg_max_price: []
+    price: []
+
+pest_data:
+  required_fields:
+    crop:
+      - crop
+      - crop_name
+    common_pests:
+      - common_pests
+      - pest
+      - pest_type
+    control_methods:
+      - control_methods
+      - pest_control
+    prevention_steps:
+      - prevention_steps
+      - preventive_measures
+
+pest_incidence_weather_correlation_2015_2025:
+  required_fields:
+    year:
+      - year
+      - farming_year
+    season:
+      - season
+    state:
+      - state
+      - region_state
+    district:
+      - district
+      - region
+    crop:
+      - crop
+      - crop_name
+    avg_temp_c:
+      - avg_temp_c
+      - average_temperature
+      - temperature_avg
+    avg_rainfall_mm:
+      - avg_rainfall_mm
+      - rainfall
+      - rain
+    avg_humidity_percent:
+      - avg_humidity_percent
+      - humidity
+    pest_type:
+      - pest_type
+      - pest
+    pest_incidence_level:
+      - pest_incidence_level
+      - pest_level
+
+production_data:
+  required_fields:
+    year:
+      - year
+    month:
+      - month
+    quarter:
+      - quarter
+    season:
+      - season
+    state:
+      - state
+      - region_state
+    district:
+      - district
+      - region
+    crop:
+      - crop
+      - crop_name
+    area_acres:
+      - area_acres
+      - cultivation_area
+    production_tonnes:
+      - production_tonnes
+      - production
+    yield_kg_per_acre:
+      - yield_kg_per_acre
+      - yield
+    cost_of_production_rs_per_acre:
+      - cost_of_production_rs_per_acre
+      - cost
+    mode_of_farming:
+      - mode_of_farming
+      - farming_method
+
+soil_data:
+  required_fields:
+    state:
+      - state
+      - region_state
+    district:
+      - district
+      - region
+    soil_type:
+      - soil_type
+      - type_of_soil
+    soil_texture:
+      - soil_texture
+      - texture
+    pH_min:
+      - pH_min
+      - ph_low
+    pH_max:
+      - pH_max
+      - ph_high
+    organic_matter_min:
+      - organic_matter_min
+    organic_matter_max:
+      - organic_matter_max
+    nitrogen_min:
+      - nitrogen_min
+      - n_min
+    nitrogen_max:
+      - nitrogen_max
+      - n_max
+    phosphorus_min:
+      - phosphorus_min
+      - p_min
+    phosphorus_max:
+      - phosphorus_max
+      - p_max
+    potassium_min:
+      - potassium_min
+      - k_min
+    potassium_max:
+      - potassium_max
+      - k_max
+    moisture_min:
+      - moisture_min
+      - water_content_min
+    moisture_max:
+      - moisture_max
+      - water_content_max
+
+state_district_crop_map:
+  required_fields:
+    state:
+      - state
+      - region_state
+    district:
+      - district
+      - region
+    crop:
+      - crop
+      - crop_name
+
+water_availability_irrigation_2015_2025:
+  required_fields:
+    year:
+      - year
+    season:
+      - season
+    state:
+      - state
+      - region_state
+    district:
+      - district
+      - region
+    crop:
+      - crop
+      - crop_name
+    groundwater_level_m:
+      - groundwater_level_m
+      - groundwater_depth
+    canal_availability_percent:
+      - canal_availability_percent
+      - canal_percentage
+    irrigation_method_used:
+      - irrigation_method_used
+      - irrigation_method
+    available_water_mcm:
+      - available_water_mcm
+      - water_available_mcm
+
+weather_data:
+  required_fields:
+    state:
+      - state
+      - region_state
+    district:
+      - district
+      - region
+    year:
+      - year
+    month:
+      - month
+    avg_temp_c:
+      - avg_temp_c
+      - temperature_avg
+    rainfall_mm:
+      - rainfall_mm
+      - rainfall
+      - rain
+
+crop_requirements:
+  required_fields:
+    crop:
+      - crop
+      - crop_name
+    season:
+      - season
+    temp_min_c:
+      - temp_min_c
+      - temperature_min
+    temp_max_c:
+      - temp_max_c
+      - temperature_max
+    rainfall_min_mm:
+      - rainfall_min_mm
+      - rainfall_min
+    rainfall_max_mm:
+      - rainfall_max_mm
+      - rainfall_max
+    soil_type:
+      - soil_type
+      - type_of_soil
+    pH_min:
+      - pH_min
+      - ph_low
+    pH_max:
+      - pH_max
+      - ph_high
+    water_req_liters_per_acre:
+      - water_req_liters_per_acre
+      - water_requirement
+    growth_duration_days:
+      - growth_duration_days
+      - duration_days
+    fertilizer_npk_ratio:
+      - fertilizer_npk_ratio
+      - npk_ratio
+    irrigation_method:
+      - irrigation_method
+
+market_demand_buyer_preferences_2015_2025:
+  required_fields:
+    year:
+      - year
+    season:
+      - season
+    state:
+      - state
+      - region_state
+    district:
+      - district
+      - region
+    crop:
+      - crop
+      - crop_name
+    mode_of_farming:
+      - mode_of_farming
+      - farming_method
+    demand_index:
+      - demand_index
+      - demand
+    local_consumption_tonnes:
+      - local_consumption_tonnes
+      - local_consumption
+    export_volume_tonnes:
+      - export_volume_tonnes
+      - export_volume
+    import_volume_tonnes:
+      - import_volume_tonnes
+      - import_volume
+    price_trend:
+      - price_trend
+
+market_infrastructure_2020_2025:
+  required_fields:
+    year:
+      - year
+    season:
+      - season
+    state:
+      - state
+      - region_state
+    district:
+      - district
+      - region
+    crop:
+      - crop
+      - crop_name
+    mandi_distance_km:
+      - mandi_distance_km
+      - market_distance
+    transport_rating:
+      - transport_rating
+      - transport_score
+    transport_category:
+      - transport_category
+      - transport_type
+    storage_availability:
+      - storage_availability
+      - storage
+    storage_availability_tonnes:
+      - storage_availability_tonnes
+      - storage_capacity

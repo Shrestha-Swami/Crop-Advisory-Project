@@ -1,0 +1,16 @@
+crop,season,temp_min_c,temp_max_c,rainfall_min_mm,rainfall_max_mm,soil_type,pH_min,pH_max,water_req_liters_per_acre,growth_duration_days,fertilizer_npk_ratio,irrigation_method
+wheat,rabi,10,25,50,100,loam,6.0,7.5,450000,120,120:60:40,flood
+rice,kharif,20,35,150,300,clay loam,5.5,7.0,1200000,150,100:50:50,flood
+paddy,kharif,20,35,150,300,clay loam,5.5,7.0,1200000,150,100:50:50,flood
+maize,kharif,18,32,50,150,sandy loam,5.8,7.0,500000,110,120:60:40,sprinkler
+millets,kharif,20,35,40,100,sandy loam,5.5,7.5,250000,90,60:40:20,drip
+barley,rabi,8,25,40,100,loamy sand,6.0,7.8,300000,100,60:30:20,flood
+turmeric,kharif,20,30,100,200,loam,5.5,7.5,700000,210,150:100:100,drip
+jowar,kharif,18,30,50,100,sandy loam,5.5,7.5,350000,120,100:50:50,sprinkler
+chillies,kharif,18,30,50,100,loam,6.0,7.5,200000,150,75:50:50,drip
+onion,rabi,13,25,50,125,loam,6.0,7.5,350000,120,80:40:40,drip
+soybean,kharif,20,30,100,150,clay loam,6.0,7.5,450000,110,30:60:30,sprinkler
+groundnut,kharif,20,30,50,100,sandy loam,6.0,7.0,400000,105,20:40:40,sprinkler
+cotton,kharif,21,30,50,100,black cotton soil,5.5,7.5,600000,180,90:45:45,drip
+sugarcane,annual,20,35,750,1200,loam,6.0,7.5,1800000,360,250:125:125,flood
+pulses,kharif,18,30,60,100,sandy loam,6.0,7.5,300000,90,20:40:20,sprinkler

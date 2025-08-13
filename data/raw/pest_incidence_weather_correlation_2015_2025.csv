@@ -1,0 +1,496 @@
+year,season,state,district,crop,avg_temp_c,avg_rainfall_mm,avg_humidity_percent,pest_type,pest_incidence_level
+2015,Kharif,Punjab,Amritsar,Rice,32.8,283.5,70.6,Brown Planthopper,High
+2015,Rabi,Punjab,Amritsar,Rice,21.8,214.5,80.7,Stem Borer,High
+2015,Zaid,Punjab,Amritsar,Rice,35.9,135.6,41.1,Brown Planthopper,Moderate
+2015,Kharif,Punjab,Amritsar,Millets,36.9,225.9,60.1,Stem Borer,High
+2015,Rabi,Punjab,Amritsar,Millets,34.9,60.9,87.7,Shoot Fly,Moderate
+2015,Zaid,Punjab,Amritsar,Millets,26.1,285.5,83.3,Stem Borer,Moderate
+2015,Kharif,Punjab,Amritsar,Wheat,35.6,59.0,78.9,Aphids,High
+2015,Rabi,Punjab,Amritsar,Wheat,31.6,296.7,82.3,Aphids,Low
+2015,Zaid,Punjab,Amritsar,Wheat,31.4,60.1,68.0,Armyworm,High
+2015,Kharif,Haryana,Hisar,Rice,21.5,68.8,78.7,Stem Borer,Moderate
+2015,Rabi,Haryana,Hisar,Rice,32.3,55.9,68.4,Stem Borer,Low
+2015,Zaid,Haryana,Hisar,Rice,26.5,274.9,73.9,Stem Borer,Moderate
+2015,Kharif,Haryana,Hisar,Maize,32.1,253.9,69.8,Fall Armyworm,Low
+2015,Rabi,Haryana,Hisar,Maize,19.2,30.4,77.7,Fall Armyworm,High
+2015,Zaid,Haryana,Hisar,Maize,18.0,123.5,57.0,Stem Borer,Moderate
+2015,Kharif,Haryana,Hisar,Wheat,33.1,88.5,42.8,Armyworm,Moderate
+2015,Rabi,Haryana,Hisar,Wheat,33.9,122.8,64.9,Armyworm,High
+2015,Zaid,Haryana,Hisar,Wheat,18.8,283.0,61.5,Armyworm,Moderate
+2015,Kharif,Maharashtra,Nagpur,Soybean,22.0,80.5,55.8,Leaf Miner,Moderate
+2015,Rabi,Maharashtra,Nagpur,Soybean,34.8,266.7,52.2,Aphids,Low
+2015,Zaid,Maharashtra,Nagpur,Soybean,29.6,67.6,80.2,Aphids,High
+2015,Kharif,Maharashtra,Nagpur,Cotton,35.0,129.0,47.1,Aphids,Low
+2015,Rabi,Maharashtra,Nagpur,Cotton,24.6,45.1,79.7,Aphids,High
+2015,Zaid,Maharashtra,Nagpur,Cotton,32.8,171.3,70.2,Aphids,High
+2015,Kharif,Maharashtra,Nagpur,Turmeric,23.8,297.5,60.4,Leaf Roller,Low
+2015,Rabi,Maharashtra,Nagpur,Turmeric,28.3,135.5,40.8,Rhizome Scale,Moderate
+2015,Zaid,Maharashtra,Nagpur,Turmeric,35.5,182.9,55.4,Leaf Roller,High
+2015,Kharif,Bihar,Patna,Maize,27.7,180.0,45.3,Stem Borer,Moderate
+2015,Rabi,Bihar,Patna,Maize,22.2,127.6,55.3,Stem Borer,Moderate
+2015,Zaid,Bihar,Patna,Maize,23.9,210.2,47.5,Fall Armyworm,Moderate
+2015,Kharif,Bihar,Patna,Paddy,27.4,183.5,86.8,Brown Planthopper,High
+2015,Rabi,Bihar,Patna,Paddy,21.9,59.4,45.7,Brown Planthopper,Low
+2015,Zaid,Bihar,Patna,Paddy,29.2,276.2,53.8,Stem Borer,High
+2015,Kharif,Bihar,Patna,Wheat,25.2,248.2,64.9,Aphids,High
+2015,Rabi,Bihar,Patna,Wheat,34.4,268.4,89.9,Armyworm,Moderate
+2015,Zaid,Bihar,Patna,Wheat,30.3,217.4,56.1,Aphids,Moderate
+2015,Kharif,Rajasthan,Jaipur,Millets,29.6,120.9,54.7,Shoot Fly,Low
+2015,Rabi,Rajasthan,Jaipur,Millets,33.9,163.3,65.8,Stem Borer,Moderate
+2015,Zaid,Rajasthan,Jaipur,Millets,28.3,88.2,48.7,Stem Borer,Moderate
+2015,Kharif,Rajasthan,Jaipur,Barley,19.9,272.1,49.2,Armyworm,High
+2015,Rabi,Rajasthan,Jaipur,Barley,23.3,107.1,43.4,Armyworm,Low
+2015,Zaid,Rajasthan,Jaipur,Barley,21.2,279.1,45.9,Aphids,Moderate
+2015,Kharif,Rajasthan,Jaipur,Wheat,25.5,45.2,53.0,Aphids,Moderate
+2015,Rabi,Rajasthan,Jaipur,Wheat,21.0,86.4,52.7,Aphids,Low
+2015,Zaid,Rajasthan,Jaipur,Wheat,20.4,225.8,44.4,Aphids,Low
+2016,Kharif,Punjab,Amritsar,Rice,32.2,190.9,83.8,Stem Borer,Moderate
+2016,Rabi,Punjab,Amritsar,Rice,22.6,245.0,43.6,Stem Borer,Moderate
+2016,Zaid,Punjab,Amritsar,Rice,34.6,276.5,88.0,Stem Borer,Low
+2016,Kharif,Punjab,Amritsar,Millets,37.6,285.4,43.8,Shoot Fly,Low
+2016,Rabi,Punjab,Amritsar,Millets,26.1,67.5,89.7,Stem Borer,Low
+2016,Zaid,Punjab,Amritsar,Millets,33.8,237.7,89.4,Stem Borer,Moderate
+2016,Kharif,Punjab,Amritsar,Wheat,19.6,23.3,80.2,Armyworm,Low
+2016,Rabi,Punjab,Amritsar,Wheat,21.0,202.9,45.3,Aphids,High
+2016,Zaid,Punjab,Amritsar,Wheat,18.0,240.8,63.6,Aphids,High
+2016,Kharif,Haryana,Hisar,Rice,37.2,241.3,69.4,Brown Planthopper,Low
+2016,Rabi,Haryana,Hisar,Rice,37.9,195.2,67.5,Brown Planthopper,High
+2016,Zaid,Haryana,Hisar,Rice,20.0,60.0,74.0,Stem Borer,Moderate
+2016,Kharif,Haryana,Hisar,Maize,34.9,223.0,56.0,Stem Borer,Moderate
+2016,Rabi,Haryana,Hisar,Maize,35.8,237.7,85.8,Stem Borer,Moderate
+2016,Zaid,Haryana,Hisar,Maize,31.8,62.4,64.9,Stem Borer,Moderate
+2016,Kharif,Haryana,Hisar,Wheat,34.5,192.8,75.0,Armyworm,Moderate
+2016,Rabi,Haryana,Hisar,Wheat,30.9,37.4,72.5,Armyworm,Low
+2016,Zaid,Haryana,Hisar,Wheat,25.3,42.8,55.5,Armyworm,High
+2016,Kharif,Maharashtra,Nagpur,Soybean,29.9,176.4,71.8,Leaf Miner,Moderate
+2016,Rabi,Maharashtra,Nagpur,Soybean,32.6,120.5,84.1,Leaf Miner,Moderate
+2016,Zaid,Maharashtra,Nagpur,Soybean,25.0,256.1,75.8,Aphids,Low
+2016,Kharif,Maharashtra,Nagpur,Cotton,24.9,145.8,66.7,Bollworm,Low
+2016,Rabi,Maharashtra,Nagpur,Cotton,32.4,263.3,59.2,Aphids,Low
+2016,Zaid,Maharashtra,Nagpur,Cotton,26.6,157.0,64.0,Aphids,Moderate
+2016,Kharif,Maharashtra,Nagpur,Turmeric,36.2,152.7,42.7,Rhizome Scale,High
+2016,Rabi,Maharashtra,Nagpur,Turmeric,36.3,95.3,79.9,Rhizome Scale,Moderate
+2016,Zaid,Maharashtra,Nagpur,Turmeric,34.6,214.3,61.5,Rhizome Scale,Moderate
+2016,Kharif,Bihar,Patna,Maize,25.3,136.8,54.7,Fall Armyworm,Moderate
+2016,Rabi,Bihar,Patna,Maize,27.2,190.9,77.3,Fall Armyworm,High
+2016,Zaid,Bihar,Patna,Maize,32.4,158.0,58.5,Stem Borer,Moderate
+2016,Kharif,Bihar,Patna,Paddy,37.3,185.8,51.3,Stem Borer,Moderate
+2016,Rabi,Bihar,Patna,Paddy,24.5,182.6,48.8,Stem Borer,Moderate
+2016,Zaid,Bihar,Patna,Paddy,32.1,179.1,71.2,Brown Planthopper,Low
+2016,Kharif,Bihar,Patna,Wheat,25.0,103.5,87.0,Armyworm,High
+2016,Rabi,Bihar,Patna,Wheat,30.6,184.1,44.4,Aphids,Low
+2016,Zaid,Bihar,Patna,Wheat,22.0,68.0,67.7,Armyworm,High
+2016,Kharif,Rajasthan,Jaipur,Millets,31.9,231.8,53.1,Shoot Fly,High
+2016,Rabi,Rajasthan,Jaipur,Millets,20.7,282.2,63.2,Shoot Fly,Moderate
+2016,Zaid,Rajasthan,Jaipur,Millets,18.2,275.8,63.9,Shoot Fly,Low
+2016,Kharif,Rajasthan,Jaipur,Barley,35.4,285.3,75.4,Armyworm,Moderate
+2016,Rabi,Rajasthan,Jaipur,Barley,26.0,269.4,47.2,Armyworm,Moderate
+2016,Zaid,Rajasthan,Jaipur,Barley,34.2,46.5,71.3,Aphids,Low
+2016,Kharif,Rajasthan,Jaipur,Wheat,37.6,179.8,54.4,Aphids,Low
+2016,Rabi,Rajasthan,Jaipur,Wheat,36.3,166.3,49.5,Armyworm,High
+2016,Zaid,Rajasthan,Jaipur,Wheat,20.1,270.5,46.1,Aphids,High
+2017,Kharif,Punjab,Amritsar,Rice,32.9,201.5,63.5,Brown Planthopper,Low
+2017,Rabi,Punjab,Amritsar,Rice,32.9,57.0,44.7,Brown Planthopper,Moderate
+2017,Zaid,Punjab,Amritsar,Rice,34.8,87.1,56.1,Stem Borer,High
+2017,Kharif,Punjab,Amritsar,Millets,34.1,102.2,72.5,Stem Borer,High
+2017,Rabi,Punjab,Amritsar,Millets,18.3,115.2,88.7,Shoot Fly,High
+2017,Zaid,Punjab,Amritsar,Millets,23.4,63.8,86.1,Stem Borer,Moderate
+2017,Kharif,Punjab,Amritsar,Wheat,28.8,269.8,40.4,Aphids,Low
+2017,Rabi,Punjab,Amritsar,Wheat,37.5,154.5,49.4,Armyworm,Low
+2017,Zaid,Punjab,Amritsar,Wheat,32.9,190.9,89.9,Aphids,Moderate
+2017,Kharif,Haryana,Hisar,Rice,24.7,83.1,75.1,Stem Borer,Moderate
+2017,Rabi,Haryana,Hisar,Rice,28.5,141.4,63.2,Stem Borer,Low
+2017,Zaid,Haryana,Hisar,Rice,29.5,103.5,79.0,Stem Borer,High
+2017,Kharif,Haryana,Hisar,Maize,25.3,90.1,44.9,Fall Armyworm,High
+2017,Rabi,Haryana,Hisar,Maize,34.5,136.6,53.6,Stem Borer,Moderate
+2017,Zaid,Haryana,Hisar,Maize,24.2,72.6,47.8,Fall Armyworm,Moderate
+2017,Kharif,Haryana,Hisar,Wheat,35.6,188.2,57.3,Aphids,Moderate
+2017,Rabi,Haryana,Hisar,Wheat,36.4,110.7,56.9,Armyworm,High
+2017,Zaid,Haryana,Hisar,Wheat,24.4,95.1,85.7,Aphids,Moderate
+2017,Kharif,Maharashtra,Nagpur,Soybean,22.2,110.3,88.8,Leaf Miner,Moderate
+2017,Rabi,Maharashtra,Nagpur,Soybean,23.6,190.8,50.9,Leaf Miner,Moderate
+2017,Zaid,Maharashtra,Nagpur,Soybean,20.0,143.2,75.8,Leaf Miner,Low
+2017,Kharif,Maharashtra,Nagpur,Cotton,32.5,71.9,78.9,Aphids,Low
+2017,Rabi,Maharashtra,Nagpur,Cotton,31.1,257.2,63.8,Aphids,High
+2017,Zaid,Maharashtra,Nagpur,Cotton,22.4,261.0,67.1,Aphids,Low
+2017,Kharif,Maharashtra,Nagpur,Turmeric,20.2,220.8,58.4,Leaf Roller,Low
+2017,Rabi,Maharashtra,Nagpur,Turmeric,35.7,185.9,72.0,Leaf Roller,Low
+2017,Zaid,Maharashtra,Nagpur,Turmeric,26.7,287.2,44.6,Rhizome Scale,Low
+2017,Kharif,Bihar,Patna,Maize,19.0,54.7,53.3,Stem Borer,Low
+2017,Rabi,Bihar,Patna,Maize,36.7,260.7,53.9,Fall Armyworm,High
+2017,Zaid,Bihar,Patna,Maize,22.6,109.8,86.6,Stem Borer,High
+2017,Kharif,Bihar,Patna,Paddy,27.3,274.9,87.3,Stem Borer,Low
+2017,Rabi,Bihar,Patna,Paddy,19.2,234.3,60.1,Stem Borer,Moderate
+2017,Zaid,Bihar,Patna,Paddy,34.3,187.2,40.9,Brown Planthopper,Moderate
+2017,Kharif,Bihar,Patna,Wheat,28.7,265.8,76.3,Aphids,Low
+2017,Rabi,Bihar,Patna,Wheat,23.0,228.1,46.2,Armyworm,Moderate
+2017,Zaid,Bihar,Patna,Wheat,37.9,194.9,80.5,Aphids,Low
+2017,Kharif,Rajasthan,Jaipur,Millets,34.5,37.9,53.9,Stem Borer,Low
+2017,Rabi,Rajasthan,Jaipur,Millets,20.3,235.0,83.0,Stem Borer,Moderate
+2017,Zaid,Rajasthan,Jaipur,Millets,32.5,250.7,89.2,Stem Borer,Low
+2017,Kharif,Rajasthan,Jaipur,Barley,37.6,50.4,89.9,Armyworm,Moderate
+2017,Rabi,Rajasthan,Jaipur,Barley,25.6,130.3,49.9,Armyworm,High
+2017,Zaid,Rajasthan,Jaipur,Barley,27.0,21.9,46.1,Armyworm,Low
+2017,Kharif,Rajasthan,Jaipur,Wheat,21.6,166.7,57.4,Aphids,Moderate
+2017,Rabi,Rajasthan,Jaipur,Wheat,37.5,58.5,67.4,Aphids,High
+2017,Zaid,Rajasthan,Jaipur,Wheat,32.9,51.1,85.6,Aphids,Moderate
+2018,Kharif,Punjab,Amritsar,Rice,28.3,150.7,49.8,Stem Borer,Low
+2018,Rabi,Punjab,Amritsar,Rice,31.1,223.8,88.6,Brown Planthopper,Moderate
+2018,Zaid,Punjab,Amritsar,Rice,35.1,178.6,47.0,Stem Borer,High
+2018,Kharif,Punjab,Amritsar,Millets,36.7,290.4,73.3,Shoot Fly,Low
+2018,Rabi,Punjab,Amritsar,Millets,37.1,222.5,44.1,Shoot Fly,Low
+2018,Zaid,Punjab,Amritsar,Millets,31.1,39.2,61.0,Stem Borer,Low
+2018,Kharif,Punjab,Amritsar,Wheat,31.3,21.7,76.5,Armyworm,Moderate
+2018,Rabi,Punjab,Amritsar,Wheat,27.4,274.6,85.3,Armyworm,High
+2018,Zaid,Punjab,Amritsar,Wheat,27.3,166.4,49.2,Armyworm,Low
+2018,Kharif,Haryana,Hisar,Rice,20.4,84.8,51.7,Brown Planthopper,Moderate
+2018,Rabi,Haryana,Hisar,Rice,21.6,149.9,56.1,Brown Planthopper,High
+2018,Zaid,Haryana,Hisar,Rice,20.2,207.0,55.1,Stem Borer,Low
+2018,Kharif,Haryana,Hisar,Maize,19.3,246.3,53.1,Fall Armyworm,High
+2018,Rabi,Haryana,Hisar,Maize,20.4,30.5,76.6,Fall Armyworm,Moderate
+2018,Zaid,Haryana,Hisar,Maize,37.9,192.6,61.6,Stem Borer,Low
+2018,Kharif,Haryana,Hisar,Wheat,18.6,169.9,45.8,Aphids,Moderate
+2018,Rabi,Haryana,Hisar,Wheat,37.1,56.9,56.8,Armyworm,Low
+2018,Zaid,Haryana,Hisar,Wheat,30.0,212.8,42.8,Armyworm,High
+2018,Kharif,Maharashtra,Nagpur,Soybean,19.7,82.5,55.0,Leaf Miner,Low
+2018,Rabi,Maharashtra,Nagpur,Soybean,25.9,105.3,77.3,Aphids,Moderate
+2018,Zaid,Maharashtra,Nagpur,Soybean,25.3,57.0,42.5,Leaf Miner,Moderate
+2018,Kharif,Maharashtra,Nagpur,Cotton,25.4,232.9,78.5,Bollworm,Low
+2018,Rabi,Maharashtra,Nagpur,Cotton,31.4,87.7,71.6,Bollworm,Low
+2018,Zaid,Maharashtra,Nagpur,Cotton,31.2,222.8,79.2,Bollworm,Low
+2018,Kharif,Maharashtra,Nagpur,Turmeric,27.6,81.7,60.8,Rhizome Scale,Moderate
+2018,Rabi,Maharashtra,Nagpur,Turmeric,26.8,233.8,89.3,Rhizome Scale,High
+2018,Zaid,Maharashtra,Nagpur,Turmeric,20.1,107.9,56.9,Rhizome Scale,High
+2018,Kharif,Bihar,Patna,Maize,21.8,21.0,47.8,Fall Armyworm,High
+2018,Rabi,Bihar,Patna,Maize,23.6,137.0,71.6,Fall Armyworm,Low
+2018,Zaid,Bihar,Patna,Maize,36.8,258.8,58.8,Stem Borer,High
+2018,Kharif,Bihar,Patna,Paddy,19.0,280.0,42.5,Stem Borer,High
+2018,Rabi,Bihar,Patna,Paddy,23.5,139.6,67.4,Brown Planthopper,Moderate
+2018,Zaid,Bihar,Patna,Paddy,19.3,176.5,54.0,Brown Planthopper,Moderate
+2018,Kharif,Bihar,Patna,Wheat,35.2,219.1,78.4,Aphids,Low
+2018,Rabi,Bihar,Patna,Wheat,20.4,98.9,74.4,Armyworm,Low
+2018,Zaid,Bihar,Patna,Wheat,26.6,274.7,40.9,Armyworm,High
+2018,Kharif,Rajasthan,Jaipur,Millets,28.2,268.8,79.7,Shoot Fly,High
+2018,Rabi,Rajasthan,Jaipur,Millets,23.4,188.7,72.0,Stem Borer,High
+2018,Zaid,Rajasthan,Jaipur,Millets,22.5,63.4,87.1,Stem Borer,Moderate
+2018,Kharif,Rajasthan,Jaipur,Barley,18.9,240.6,47.8,Armyworm,Moderate
+2018,Rabi,Rajasthan,Jaipur,Barley,20.4,190.2,44.4,Aphids,Low
+2018,Zaid,Rajasthan,Jaipur,Barley,37.5,285.1,61.9,Aphids,Moderate
+2018,Kharif,Rajasthan,Jaipur,Wheat,18.2,238.7,51.2,Armyworm,Low
+2018,Rabi,Rajasthan,Jaipur,Wheat,26.8,200.1,41.6,Armyworm,Low
+2018,Zaid,Rajasthan,Jaipur,Wheat,20.1,48.8,62.1,Aphids,High
+2019,Kharif,Punjab,Amritsar,Rice,37.2,127.7,72.0,Stem Borer,Low
+2019,Rabi,Punjab,Amritsar,Rice,34.0,91.7,69.2,Stem Borer,Moderate
+2019,Zaid,Punjab,Amritsar,Rice,21.1,195.1,78.1,Stem Borer,Low
+2019,Kharif,Punjab,Amritsar,Millets,18.9,255.2,76.5,Shoot Fly,High
+2019,Rabi,Punjab,Amritsar,Millets,30.2,57.0,52.0,Stem Borer,Moderate
+2019,Zaid,Punjab,Amritsar,Millets,20.5,148.9,85.7,Shoot Fly,Low
+2019,Kharif,Punjab,Amritsar,Wheat,28.9,148.8,76.5,Aphids,High
+2019,Rabi,Punjab,Amritsar,Wheat,35.3,273.7,51.2,Aphids,Low
+2019,Zaid,Punjab,Amritsar,Wheat,21.4,132.0,44.7,Aphids,Moderate
+2019,Kharif,Haryana,Hisar,Rice,35.3,70.6,77.2,Stem Borer,Low
+2019,Rabi,Haryana,Hisar,Rice,18.5,132.5,88.4,Brown Planthopper,High
+2019,Zaid,Haryana,Hisar,Rice,38.0,153.2,58.2,Brown Planthopper,Moderate
+2019,Kharif,Haryana,Hisar,Maize,30.3,97.8,64.8,Fall Armyworm,High
+2019,Rabi,Haryana,Hisar,Maize,33.1,219.4,67.5,Stem Borer,Moderate
+2019,Zaid,Haryana,Hisar,Maize,18.2,292.4,70.7,Stem Borer,Low
+2019,Kharif,Haryana,Hisar,Wheat,36.5,77.9,66.8,Aphids,High
+2019,Rabi,Haryana,Hisar,Wheat,34.8,249.7,77.9,Aphids,Low
+2019,Zaid,Haryana,Hisar,Wheat,18.0,270.6,52.8,Armyworm,Low
+2019,Kharif,Maharashtra,Nagpur,Soybean,29.6,123.0,86.7,Leaf Miner,Moderate
+2019,Rabi,Maharashtra,Nagpur,Soybean,18.8,91.6,78.8,Aphids,Moderate
+2019,Zaid,Maharashtra,Nagpur,Soybean,29.5,77.3,56.2,Aphids,Moderate
+2019,Kharif,Maharashtra,Nagpur,Cotton,20.7,21.3,81.0,Bollworm,Moderate
+2019,Rabi,Maharashtra,Nagpur,Cotton,28.3,85.7,67.0,Aphids,Low
+2019,Zaid,Maharashtra,Nagpur,Cotton,20.1,182.7,43.8,Bollworm,Low
+2019,Kharif,Maharashtra,Nagpur,Turmeric,25.2,105.4,59.2,Rhizome Scale,Low
+2019,Rabi,Maharashtra,Nagpur,Turmeric,19.6,192.8,65.8,Leaf Roller,Low
+2019,Zaid,Maharashtra,Nagpur,Turmeric,37.6,21.4,43.7,Leaf Roller,Moderate
+2019,Kharif,Bihar,Patna,Maize,31.9,28.9,41.7,Stem Borer,Low
+2019,Rabi,Bihar,Patna,Maize,27.1,145.3,64.6,Fall Armyworm,High
+2019,Zaid,Bihar,Patna,Maize,37.2,83.2,84.7,Fall Armyworm,Moderate
+2019,Kharif,Bihar,Patna,Paddy,21.3,189.1,70.4,Brown Planthopper,High
+2019,Rabi,Bihar,Patna,Paddy,35.2,257.0,67.4,Brown Planthopper,Low
+2019,Zaid,Bihar,Patna,Paddy,34.8,70.6,87.7,Brown Planthopper,Low
+2019,Kharif,Bihar,Patna,Wheat,31.7,250.2,42.0,Armyworm,Moderate
+2019,Rabi,Bihar,Patna,Wheat,37.8,108.2,61.8,Armyworm,High
+2019,Zaid,Bihar,Patna,Wheat,30.4,203.5,86.0,Armyworm,High
+2019,Kharif,Rajasthan,Jaipur,Millets,37.5,84.0,68.0,Shoot Fly,Low
+2019,Rabi,Rajasthan,Jaipur,Millets,19.8,50.6,55.0,Shoot Fly,High
+2019,Zaid,Rajasthan,Jaipur,Millets,18.8,265.0,47.9,Stem Borer,High
+2019,Kharif,Rajasthan,Jaipur,Barley,29.3,111.1,50.0,Armyworm,Low
+2019,Rabi,Rajasthan,Jaipur,Barley,32.3,84.7,55.6,Aphids,High
+2019,Zaid,Rajasthan,Jaipur,Barley,25.8,45.7,68.4,Aphids,Moderate
+2019,Kharif,Rajasthan,Jaipur,Wheat,20.4,259.2,69.7,Aphids,High
+2019,Rabi,Rajasthan,Jaipur,Wheat,22.9,221.2,69.7,Aphids,Low
+2019,Zaid,Rajasthan,Jaipur,Wheat,31.7,129.0,53.0,Armyworm,High
+2020,Kharif,Punjab,Amritsar,Rice,34.6,101.3,79.8,Brown Planthopper,Moderate
+2020,Rabi,Punjab,Amritsar,Rice,21.0,229.4,66.9,Stem Borer,High
+2020,Zaid,Punjab,Amritsar,Rice,26.4,223.2,41.3,Brown Planthopper,Low
+2020,Kharif,Punjab,Amritsar,Millets,35.3,63.6,46.6,Stem Borer,Low
+2020,Rabi,Punjab,Amritsar,Millets,18.9,154.5,52.0,Shoot Fly,High
+2020,Zaid,Punjab,Amritsar,Millets,36.9,179.5,66.6,Stem Borer,Low
+2020,Kharif,Punjab,Amritsar,Wheat,30.6,154.8,46.9,Armyworm,High
+2020,Rabi,Punjab,Amritsar,Wheat,21.2,253.8,66.4,Armyworm,High
+2020,Zaid,Punjab,Amritsar,Wheat,32.6,167.2,55.8,Armyworm,Low
+2020,Kharif,Haryana,Hisar,Rice,37.5,178.2,47.0,Stem Borer,Low
+2020,Rabi,Haryana,Hisar,Rice,33.6,117.1,84.6,Brown Planthopper,High
+2020,Zaid,Haryana,Hisar,Rice,25.2,147.3,89.1,Stem Borer,Moderate
+2020,Kharif,Haryana,Hisar,Maize,32.1,104.8,68.7,Fall Armyworm,Moderate
+2020,Rabi,Haryana,Hisar,Maize,30.8,223.9,69.8,Stem Borer,High
+2020,Zaid,Haryana,Hisar,Maize,26.4,157.5,43.9,Fall Armyworm,High
+2020,Kharif,Haryana,Hisar,Wheat,29.9,26.1,72.0,Aphids,Moderate
+2020,Rabi,Haryana,Hisar,Wheat,26.2,38.7,72.2,Aphids,Moderate
+2020,Zaid,Haryana,Hisar,Wheat,22.9,20.5,70.1,Armyworm,Low
+2020,Kharif,Maharashtra,Nagpur,Soybean,32.4,73.0,53.7,Leaf Miner,Low
+2020,Rabi,Maharashtra,Nagpur,Soybean,20.2,266.9,50.3,Leaf Miner,High
+2020,Zaid,Maharashtra,Nagpur,Soybean,29.8,43.8,59.0,Leaf Miner,Moderate
+2020,Kharif,Maharashtra,Nagpur,Cotton,29.4,33.3,86.2,Aphids,Low
+2020,Rabi,Maharashtra,Nagpur,Cotton,29.4,69.9,89.2,Aphids,Moderate
+2020,Zaid,Maharashtra,Nagpur,Cotton,19.4,114.8,46.6,Aphids,Low
+2020,Kharif,Maharashtra,Nagpur,Turmeric,22.2,166.5,80.9,Leaf Roller,Low
+2020,Rabi,Maharashtra,Nagpur,Turmeric,27.4,276.5,53.9,Leaf Roller,Low
+2020,Zaid,Maharashtra,Nagpur,Turmeric,27.0,86.8,77.9,Rhizome Scale,High
+2020,Kharif,Bihar,Patna,Maize,36.0,35.5,80.9,Stem Borer,High
+2020,Rabi,Bihar,Patna,Maize,18.6,31.2,66.5,Stem Borer,Moderate
+2020,Zaid,Bihar,Patna,Maize,30.7,102.2,54.0,Stem Borer,Moderate
+2020,Kharif,Bihar,Patna,Paddy,25.7,266.0,89.7,Stem Borer,Low
+2020,Rabi,Bihar,Patna,Paddy,29.2,272.5,40.9,Brown Planthopper,Low
+2020,Zaid,Bihar,Patna,Paddy,21.1,220.5,87.3,Brown Planthopper,High
+2020,Kharif,Bihar,Patna,Wheat,31.8,204.2,68.9,Armyworm,Moderate
+2020,Rabi,Bihar,Patna,Wheat,20.5,153.4,51.6,Armyworm,Low
+2020,Zaid,Bihar,Patna,Wheat,26.8,249.2,44.2,Aphids,Moderate
+2020,Kharif,Rajasthan,Jaipur,Millets,25.3,37.9,45.0,Stem Borer,Moderate
+2020,Rabi,Rajasthan,Jaipur,Millets,32.6,123.7,89.6,Stem Borer,High
+2020,Zaid,Rajasthan,Jaipur,Millets,26.9,231.0,42.7,Stem Borer,High
+2020,Kharif,Rajasthan,Jaipur,Barley,24.9,75.5,86.1,Armyworm,Low
+2020,Rabi,Rajasthan,Jaipur,Barley,37.4,283.0,80.6,Armyworm,High
+2020,Zaid,Rajasthan,Jaipur,Barley,33.1,100.8,52.3,Armyworm,Low
+2020,Kharif,Rajasthan,Jaipur,Wheat,28.6,164.5,77.8,Aphids,Moderate
+2020,Rabi,Rajasthan,Jaipur,Wheat,28.3,49.0,40.1,Armyworm,Moderate
+2020,Zaid,Rajasthan,Jaipur,Wheat,32.7,168.6,50.7,Aphids,Low
+2021,Kharif,Punjab,Amritsar,Rice,29.6,26.7,72.4,Stem Borer,Low
+2021,Rabi,Punjab,Amritsar,Rice,21.4,80.0,81.2,Stem Borer,High
+2021,Zaid,Punjab,Amritsar,Rice,25.7,128.0,51.2,Stem Borer,Low
+2021,Kharif,Punjab,Amritsar,Millets,27.8,234.9,53.8,Shoot Fly,High
+2021,Rabi,Punjab,Amritsar,Millets,35.5,147.3,53.0,Shoot Fly,High
+2021,Zaid,Punjab,Amritsar,Millets,36.0,265.4,83.5,Shoot Fly,Low
+2021,Kharif,Punjab,Amritsar,Wheat,33.0,150.2,72.1,Armyworm,Low
+2021,Rabi,Punjab,Amritsar,Wheat,37.9,92.5,49.1,Armyworm,Moderate
+2021,Zaid,Punjab,Amritsar,Wheat,23.3,41.3,52.3,Armyworm,High
+2021,Kharif,Haryana,Hisar,Rice,18.5,179.6,72.2,Stem Borer,Low
+2021,Rabi,Haryana,Hisar,Rice,26.0,90.9,50.4,Brown Planthopper,Low
+2021,Zaid,Haryana,Hisar,Rice,20.8,28.2,73.4,Stem Borer,High
+2021,Kharif,Haryana,Hisar,Maize,26.2,294.5,43.9,Fall Armyworm,Low
+2021,Rabi,Haryana,Hisar,Maize,34.3,114.5,71.9,Fall Armyworm,Low
+2021,Zaid,Haryana,Hisar,Maize,29.9,193.2,61.3,Fall Armyworm,Moderate
+2021,Kharif,Haryana,Hisar,Wheat,30.5,296.3,65.1,Armyworm,Moderate
+2021,Rabi,Haryana,Hisar,Wheat,32.1,169.9,57.8,Aphids,Moderate
+2021,Zaid,Haryana,Hisar,Wheat,19.1,34.8,46.6,Armyworm,Moderate
+2021,Kharif,Maharashtra,Nagpur,Soybean,30.6,165.1,64.3,Aphids,Moderate
+2021,Rabi,Maharashtra,Nagpur,Soybean,24.9,262.8,59.0,Aphids,Low
+2021,Zaid,Maharashtra,Nagpur,Soybean,33.3,126.3,66.4,Aphids,Moderate
+2021,Kharif,Maharashtra,Nagpur,Cotton,28.7,113.8,71.6,Bollworm,Low
+2021,Rabi,Maharashtra,Nagpur,Cotton,27.9,95.8,74.5,Bollworm,Low
+2021,Zaid,Maharashtra,Nagpur,Cotton,30.0,181.9,49.5,Aphids,Low
+2021,Kharif,Maharashtra,Nagpur,Turmeric,33.8,275.9,67.8,Rhizome Scale,Moderate
+2021,Rabi,Maharashtra,Nagpur,Turmeric,27.5,297.6,64.3,Rhizome Scale,High
+2021,Zaid,Maharashtra,Nagpur,Turmeric,33.7,73.8,56.6,Rhizome Scale,Low
+2021,Kharif,Bihar,Patna,Maize,37.7,146.9,70.4,Fall Armyworm,Moderate
+2021,Rabi,Bihar,Patna,Maize,23.1,289.8,59.9,Fall Armyworm,Moderate
+2021,Zaid,Bihar,Patna,Maize,27.2,176.9,44.1,Stem Borer,Low
+2021,Kharif,Bihar,Patna,Paddy,19.9,90.8,88.7,Brown Planthopper,Moderate
+2021,Rabi,Bihar,Patna,Paddy,23.8,236.1,42.7,Brown Planthopper,High
+2021,Zaid,Bihar,Patna,Paddy,19.4,247.0,45.9,Stem Borer,High
+2021,Kharif,Bihar,Patna,Wheat,23.2,27.7,46.3,Aphids,Moderate
+2021,Rabi,Bihar,Patna,Wheat,18.2,256.6,75.5,Aphids,Low
+2021,Zaid,Bihar,Patna,Wheat,29.4,299.3,84.1,Armyworm,Low
+2021,Kharif,Rajasthan,Jaipur,Millets,33.1,137.3,43.1,Shoot Fly,High
+2021,Rabi,Rajasthan,Jaipur,Millets,33.1,57.1,84.2,Shoot Fly,Moderate
+2021,Zaid,Rajasthan,Jaipur,Millets,28.2,117.3,48.6,Stem Borer,Low
+2021,Kharif,Rajasthan,Jaipur,Barley,25.5,132.6,83.7,Aphids,Low
+2021,Rabi,Rajasthan,Jaipur,Barley,20.3,232.4,78.3,Armyworm,High
+2021,Zaid,Rajasthan,Jaipur,Barley,28.7,169.4,54.9,Aphids,Low
+2021,Kharif,Rajasthan,Jaipur,Wheat,24.7,136.2,84.5,Armyworm,Low
+2021,Rabi,Rajasthan,Jaipur,Wheat,34.6,115.3,49.9,Aphids,Moderate
+2021,Zaid,Rajasthan,Jaipur,Wheat,19.1,212.6,76.8,Armyworm,Low
+2022,Kharif,Punjab,Amritsar,Rice,33.5,298.5,44.4,Stem Borer,High
+2022,Rabi,Punjab,Amritsar,Rice,35.4,253.9,72.3,Brown Planthopper,High
+2022,Zaid,Punjab,Amritsar,Rice,20.2,273.1,46.0,Brown Planthopper,High
+2022,Kharif,Punjab,Amritsar,Millets,27.2,108.4,55.8,Stem Borer,Moderate
+2022,Rabi,Punjab,Amritsar,Millets,33.9,231.1,84.5,Stem Borer,Low
+2022,Zaid,Punjab,Amritsar,Millets,22.5,92.1,61.3,Shoot Fly,Moderate
+2022,Kharif,Punjab,Amritsar,Wheat,22.4,207.1,42.1,Aphids,High
+2022,Rabi,Punjab,Amritsar,Wheat,18.5,136.3,80.5,Aphids,Low
+2022,Zaid,Punjab,Amritsar,Wheat,34.1,169.5,45.1,Aphids,High
+2022,Kharif,Haryana,Hisar,Rice,25.3,95.2,67.5,Stem Borer,Low
+2022,Rabi,Haryana,Hisar,Rice,34.6,121.0,47.2,Stem Borer,Moderate
+2022,Zaid,Haryana,Hisar,Rice,35.8,177.8,78.7,Brown Planthopper,High
+2022,Kharif,Haryana,Hisar,Maize,23.8,65.4,86.7,Stem Borer,Low
+2022,Rabi,Haryana,Hisar,Maize,25.2,288.6,75.3,Stem Borer,Moderate
+2022,Zaid,Haryana,Hisar,Maize,18.5,249.6,63.8,Stem Borer,Moderate
+2022,Kharif,Haryana,Hisar,Wheat,20.2,125.8,54.3,Aphids,Moderate
+2022,Rabi,Haryana,Hisar,Wheat,34.4,263.0,57.5,Aphids,Moderate
+2022,Zaid,Haryana,Hisar,Wheat,33.9,52.2,77.2,Armyworm,Moderate
+2022,Kharif,Maharashtra,Nagpur,Soybean,36.3,90.9,45.8,Leaf Miner,Low
+2022,Rabi,Maharashtra,Nagpur,Soybean,35.1,130.2,84.7,Aphids,High
+2022,Zaid,Maharashtra,Nagpur,Soybean,21.5,229.3,74.9,Aphids,High
+2022,Kharif,Maharashtra,Nagpur,Cotton,19.2,212.6,40.7,Aphids,Moderate
+2022,Rabi,Maharashtra,Nagpur,Cotton,18.2,48.8,49.1,Aphids,High
+2022,Zaid,Maharashtra,Nagpur,Cotton,27.7,177.7,74.0,Aphids,Low
+2022,Kharif,Maharashtra,Nagpur,Turmeric,30.0,183.1,45.6,Leaf Roller,Moderate
+2022,Rabi,Maharashtra,Nagpur,Turmeric,28.5,289.1,67.4,Rhizome Scale,Low
+2022,Zaid,Maharashtra,Nagpur,Turmeric,28.1,145.4,41.5,Rhizome Scale,Low
+2022,Kharif,Bihar,Patna,Maize,28.6,31.4,64.3,Stem Borer,Moderate
+2022,Rabi,Bihar,Patna,Maize,20.9,186.7,77.7,Stem Borer,Low
+2022,Zaid,Bihar,Patna,Maize,19.4,38.2,69.9,Fall Armyworm,Moderate
+2022,Kharif,Bihar,Patna,Paddy,34.2,80.1,69.0,Stem Borer,Moderate
+2022,Rabi,Bihar,Patna,Paddy,25.8,190.8,83.6,Stem Borer,Moderate
+2022,Zaid,Bihar,Patna,Paddy,25.8,98.6,80.9,Brown Planthopper,Low
+2022,Kharif,Bihar,Patna,Wheat,21.9,179.4,82.6,Armyworm,Low
+2022,Rabi,Bihar,Patna,Wheat,35.1,233.4,85.7,Aphids,Moderate
+2022,Zaid,Bihar,Patna,Wheat,22.5,52.0,45.4,Armyworm,High
+2022,Kharif,Rajasthan,Jaipur,Millets,27.1,134.2,56.0,Stem Borer,High
+2022,Rabi,Rajasthan,Jaipur,Millets,31.0,144.1,78.2,Stem Borer,High
+2022,Zaid,Rajasthan,Jaipur,Millets,18.4,296.0,60.4,Shoot Fly,Moderate
+2022,Kharif,Rajasthan,Jaipur,Barley,21.8,280.7,45.4,Aphids,Low
+2022,Rabi,Rajasthan,Jaipur,Barley,34.2,26.2,83.1,Aphids,Low
+2022,Zaid,Rajasthan,Jaipur,Barley,32.2,271.1,67.6,Aphids,Moderate
+2022,Kharif,Rajasthan,Jaipur,Wheat,30.1,180.8,52.1,Armyworm,Moderate
+2022,Rabi,Rajasthan,Jaipur,Wheat,26.3,53.1,62.9,Armyworm,High
+2022,Zaid,Rajasthan,Jaipur,Wheat,34.3,141.9,41.5,Armyworm,Low
+2023,Kharif,Punjab,Amritsar,Rice,30.6,212.0,72.4,Brown Planthopper,Moderate
+2023,Rabi,Punjab,Amritsar,Rice,36.5,204.8,76.4,Brown Planthopper,Moderate
+2023,Zaid,Punjab,Amritsar,Rice,23.0,34.3,89.5,Brown Planthopper,Low
+2023,Kharif,Punjab,Amritsar,Millets,22.9,282.1,87.1,Shoot Fly,Low
+2023,Rabi,Punjab,Amritsar,Millets,28.8,170.7,72.4,Shoot Fly,Moderate
+2023,Zaid,Punjab,Amritsar,Millets,24.8,80.5,81.9,Shoot Fly,Moderate
+2023,Kharif,Punjab,Amritsar,Wheat,30.7,189.3,68.8,Armyworm,Moderate
+2023,Rabi,Punjab,Amritsar,Wheat,29.3,133.4,54.0,Aphids,Moderate
+2023,Zaid,Punjab,Amritsar,Wheat,29.1,213.3,61.6,Armyworm,High
+2023,Kharif,Haryana,Hisar,Rice,30.2,286.1,67.7,Stem Borer,High
+2023,Rabi,Haryana,Hisar,Rice,20.7,63.5,52.9,Brown Planthopper,Low
+2023,Zaid,Haryana,Hisar,Rice,32.0,295.3,86.2,Stem Borer,Low
+2023,Kharif,Haryana,Hisar,Maize,23.3,76.4,65.0,Fall Armyworm,Low
+2023,Rabi,Haryana,Hisar,Maize,31.3,156.4,49.9,Stem Borer,Moderate
+2023,Zaid,Haryana,Hisar,Maize,34.1,57.0,62.8,Stem Borer,Low
+2023,Kharif,Haryana,Hisar,Wheat,20.3,173.7,86.0,Armyworm,Moderate
+2023,Rabi,Haryana,Hisar,Wheat,22.7,187.2,88.3,Aphids,Low
+2023,Zaid,Haryana,Hisar,Wheat,20.4,93.7,72.9,Armyworm,Low
+2023,Kharif,Maharashtra,Nagpur,Soybean,33.9,145.7,65.5,Aphids,Moderate
+2023,Rabi,Maharashtra,Nagpur,Soybean,33.2,101.1,53.4,Leaf Miner,Low
+2023,Zaid,Maharashtra,Nagpur,Soybean,34.2,34.3,76.7,Aphids,Moderate
+2023,Kharif,Maharashtra,Nagpur,Cotton,28.5,76.2,54.3,Bollworm,Low
+2023,Rabi,Maharashtra,Nagpur,Cotton,21.1,216.9,41.8,Bollworm,Low
+2023,Zaid,Maharashtra,Nagpur,Cotton,31.5,219.9,81.7,Bollworm,High
+2023,Kharif,Maharashtra,Nagpur,Turmeric,30.5,194.2,89.6,Leaf Roller,Moderate
+2023,Rabi,Maharashtra,Nagpur,Turmeric,30.5,144.5,74.4,Leaf Roller,Moderate
+2023,Zaid,Maharashtra,Nagpur,Turmeric,29.2,104.5,49.3,Leaf Roller,Low
+2023,Kharif,Bihar,Patna,Maize,32.6,23.8,48.1,Stem Borer,High
+2023,Rabi,Bihar,Patna,Maize,36.0,236.7,65.6,Stem Borer,Moderate
+2023,Zaid,Bihar,Patna,Maize,30.7,73.4,85.3,Fall Armyworm,Low
+2023,Kharif,Bihar,Patna,Paddy,23.6,78.3,61.8,Brown Planthopper,High
+2023,Rabi,Bihar,Patna,Paddy,37.7,145.7,79.1,Stem Borer,High
+2023,Zaid,Bihar,Patna,Paddy,22.0,292.9,49.9,Stem Borer,Moderate
+2023,Kharif,Bihar,Patna,Wheat,33.9,293.1,54.0,Armyworm,Moderate
+2023,Rabi,Bihar,Patna,Wheat,34.8,297.6,73.0,Armyworm,Moderate
+2023,Zaid,Bihar,Patna,Wheat,37.2,61.9,74.0,Aphids,High
+2023,Kharif,Rajasthan,Jaipur,Millets,31.9,243.8,52.9,Shoot Fly,High
+2023,Rabi,Rajasthan,Jaipur,Millets,34.9,138.3,86.5,Shoot Fly,Moderate
+2023,Zaid,Rajasthan,Jaipur,Millets,30.7,136.3,79.3,Stem Borer,Low
+2023,Kharif,Rajasthan,Jaipur,Barley,31.9,115.2,44.7,Aphids,Moderate
+2023,Rabi,Rajasthan,Jaipur,Barley,31.0,157.4,72.2,Aphids,Low
+2023,Zaid,Rajasthan,Jaipur,Barley,31.6,275.7,87.9,Aphids,Low
+2023,Kharif,Rajasthan,Jaipur,Wheat,30.9,48.1,78.5,Aphids,Moderate
+2023,Rabi,Rajasthan,Jaipur,Wheat,21.4,206.0,82.8,Armyworm,High
+2023,Zaid,Rajasthan,Jaipur,Wheat,27.7,246.1,74.8,Aphids,Moderate
+2024,Kharif,Punjab,Amritsar,Rice,21.5,120.8,77.8,Stem Borer,Moderate
+2024,Rabi,Punjab,Amritsar,Rice,35.2,151.1,66.9,Stem Borer,High
+2024,Zaid,Punjab,Amritsar,Rice,31.6,292.5,68.5,Brown Planthopper,Moderate
+2024,Kharif,Punjab,Amritsar,Millets,21.4,282.9,47.7,Shoot Fly,Low
+2024,Rabi,Punjab,Amritsar,Millets,33.7,46.6,55.5,Shoot Fly,Moderate
+2024,Zaid,Punjab,Amritsar,Millets,19.6,269.7,51.5,Stem Borer,Moderate
+2024,Kharif,Punjab,Amritsar,Wheat,33.4,210.5,55.6,Aphids,Low
+2024,Rabi,Punjab,Amritsar,Wheat,30.4,170.7,59.4,Aphids,Low
+2024,Zaid,Punjab,Amritsar,Wheat,25.4,268.0,69.9,Aphids,Moderate
+2024,Kharif,Haryana,Hisar,Rice,28.8,294.5,45.8,Stem Borer,High
+2024,Rabi,Haryana,Hisar,Rice,32.4,47.7,66.4,Brown Planthopper,High
+2024,Zaid,Haryana,Hisar,Rice,25.6,195.6,63.3,Brown Planthopper,High
+2024,Kharif,Haryana,Hisar,Maize,31.8,243.5,73.7,Fall Armyworm,Moderate
+2024,Rabi,Haryana,Hisar,Maize,18.1,278.2,66.0,Stem Borer,High
+2024,Zaid,Haryana,Hisar,Maize,30.3,209.3,84.8,Fall Armyworm,Low
+2024,Kharif,Haryana,Hisar,Wheat,29.4,214.8,61.4,Aphids,High
+2024,Rabi,Haryana,Hisar,Wheat,18.0,215.9,74.4,Armyworm,Moderate
+2024,Zaid,Haryana,Hisar,Wheat,30.5,134.5,46.9,Aphids,Low
+2024,Kharif,Maharashtra,Nagpur,Soybean,37.4,47.0,58.3,Aphids,High
+2024,Rabi,Maharashtra,Nagpur,Soybean,36.3,277.6,61.3,Aphids,High
+2024,Zaid,Maharashtra,Nagpur,Soybean,25.1,166.8,76.3,Leaf Miner,Moderate
+2024,Kharif,Maharashtra,Nagpur,Cotton,19.2,178.8,80.4,Bollworm,Moderate
+2024,Rabi,Maharashtra,Nagpur,Cotton,29.0,30.4,68.6,Bollworm,High
+2024,Zaid,Maharashtra,Nagpur,Cotton,32.5,83.7,62.3,Bollworm,High
+2024,Kharif,Maharashtra,Nagpur,Turmeric,19.6,189.6,84.7,Rhizome Scale,High
+2024,Rabi,Maharashtra,Nagpur,Turmeric,23.0,90.8,74.6,Leaf Roller,Moderate
+2024,Zaid,Maharashtra,Nagpur,Turmeric,33.3,86.9,60.7,Leaf Roller,High
+2024,Kharif,Bihar,Patna,Maize,29.7,100.5,87.1,Fall Armyworm,Moderate
+2024,Rabi,Bihar,Patna,Maize,34.6,215.4,86.9,Fall Armyworm,Moderate
+2024,Zaid,Bihar,Patna,Maize,21.8,247.9,43.3,Fall Armyworm,Low
+2024,Kharif,Bihar,Patna,Paddy,22.2,180.1,69.0,Stem Borer,Moderate
+2024,Rabi,Bihar,Patna,Paddy,29.6,277.0,73.7,Stem Borer,Low
+2024,Zaid,Bihar,Patna,Paddy,29.0,101.2,53.6,Stem Borer,Moderate
+2024,Kharif,Bihar,Patna,Wheat,36.6,299.0,44.3,Aphids,Moderate
+2024,Rabi,Bihar,Patna,Wheat,33.0,51.5,54.4,Armyworm,Moderate
+2024,Zaid,Bihar,Patna,Wheat,30.0,261.6,50.8,Aphids,Low
+2024,Kharif,Rajasthan,Jaipur,Millets,21.1,122.0,85.3,Shoot Fly,High
+2024,Rabi,Rajasthan,Jaipur,Millets,26.0,264.5,58.1,Shoot Fly,Moderate
+2024,Zaid,Rajasthan,Jaipur,Millets,32.8,75.2,83.8,Shoot Fly,High
+2024,Kharif,Rajasthan,Jaipur,Barley,34.0,244.9,62.3,Armyworm,Moderate
+2024,Rabi,Rajasthan,Jaipur,Barley,37.7,160.5,66.5,Aphids,Moderate
+2024,Zaid,Rajasthan,Jaipur,Barley,18.3,36.9,82.5,Armyworm,Low
+2024,Kharif,Rajasthan,Jaipur,Wheat,37.6,117.2,55.2,Armyworm,Moderate
+2024,Rabi,Rajasthan,Jaipur,Wheat,29.7,236.1,47.2,Aphids,Low
+2024,Zaid,Rajasthan,Jaipur,Wheat,33.2,169.3,52.4,Armyworm,Moderate
+2025,Kharif,Punjab,Amritsar,Rice,27.6,251.7,73.7,Stem Borer,Moderate
+2025,Rabi,Punjab,Amritsar,Rice,28.2,283.3,78.9,Stem Borer,Moderate
+2025,Zaid,Punjab,Amritsar,Rice,21.7,276.9,65.1,Stem Borer,High
+2025,Kharif,Punjab,Amritsar,Millets,34.9,238.3,52.9,Stem Borer,High
+2025,Rabi,Punjab,Amritsar,Millets,35.4,295.1,49.8,Shoot Fly,High
+2025,Zaid,Punjab,Amritsar,Millets,24.1,150.9,52.3,Shoot Fly,Low
+2025,Kharif,Punjab,Amritsar,Wheat,18.1,27.5,61.9,Aphids,High
+2025,Rabi,Punjab,Amritsar,Wheat,23.6,54.1,67.8,Armyworm,Low
+2025,Zaid,Punjab,Amritsar,Wheat,37.5,93.4,47.2,Aphids,Low
+2025,Kharif,Haryana,Hisar,Rice,22.3,106.8,46.5,Brown Planthopper,Moderate
+2025,Rabi,Haryana,Hisar,Rice,22.1,279.9,55.4,Stem Borer,Low
+2025,Zaid,Haryana,Hisar,Rice,35.2,211.3,54.6,Stem Borer,High
+2025,Kharif,Haryana,Hisar,Maize,28.9,138.9,40.5,Fall Armyworm,Low
+2025,Rabi,Haryana,Hisar,Maize,35.7,136.6,53.0,Stem Borer,High
+2025,Zaid,Haryana,Hisar,Maize,21.5,146.0,49.0,Fall Armyworm,Moderate
+2025,Kharif,Haryana,Hisar,Wheat,23.8,244.4,70.5,Armyworm,Low
+2025,Rabi,Haryana,Hisar,Wheat,36.7,212.7,68.8,Armyworm,Low
+2025,Zaid,Haryana,Hisar,Wheat,26.3,241.2,54.2,Armyworm,Low
+2025,Kharif,Maharashtra,Nagpur,Soybean,29.1,146.6,46.4,Aphids,Moderate
+2025,Rabi,Maharashtra,Nagpur,Soybean,26.9,267.0,79.7,Aphids,Low
+2025,Zaid,Maharashtra,Nagpur,Soybean,25.6,53.0,52.2,Aphids,Low
+2025,Kharif,Maharashtra,Nagpur,Cotton,25.7,174.1,71.4,Aphids,Moderate
+2025,Rabi,Maharashtra,Nagpur,Cotton,26.2,159.8,67.9,Bollworm,Moderate
+2025,Zaid,Maharashtra,Nagpur,Cotton,29.1,32.5,87.0,Aphids,Moderate
+2025,Kharif,Maharashtra,Nagpur,Turmeric,24.2,262.1,56.0,Rhizome Scale,Moderate
+2025,Rabi,Maharashtra,Nagpur,Turmeric,18.5,295.1,73.0,Rhizome Scale,Low
+2025,Zaid,Maharashtra,Nagpur,Turmeric,36.8,31.1,74.6,Leaf Roller,Moderate
+2025,Kharif,Bihar,Patna,Maize,19.6,96.0,73.0,Stem Borer,Low
+2025,Rabi,Bihar,Patna,Maize,24.4,282.5,77.6,Stem Borer,Moderate
+2025,Zaid,Bihar,Patna,Maize,24.5,216.7,48.7,Stem Borer,Low
+2025,Kharif,Bihar,Patna,Paddy,33.4,242.6,60.8,Stem Borer,Low
+2025,Rabi,Bihar,Patna,Paddy,20.7,144.0,65.1,Brown Planthopper,Moderate
+2025,Zaid,Bihar,Patna,Paddy,18.3,104.7,61.7,Stem Borer,Low
+2025,Kharif,Bihar,Patna,Wheat,29.9,105.3,61.4,Armyworm,High
+2025,Rabi,Bihar,Patna,Wheat,18.4,97.3,64.4,Armyworm,Low
+2025,Zaid,Bihar,Patna,Wheat,21.4,95.1,40.1,Armyworm,Low
+2025,Kharif,Rajasthan,Jaipur,Millets,27.8,131.7,62.8,Shoot Fly,Moderate
+2025,Rabi,Rajasthan,Jaipur,Millets,32.9,180.5,71.1,Stem Borer,Moderate
+2025,Zaid,Rajasthan,Jaipur,Millets,35.1,109.7,80.9,Stem Borer,High
+2025,Kharif,Rajasthan,Jaipur,Barley,35.3,193.7,64.3,Armyworm,Moderate
+2025,Rabi,Rajasthan,Jaipur,Barley,28.5,154.0,79.1,Armyworm,High
+2025,Zaid,Rajasthan,Jaipur,Barley,36.5,276.4,42.2,Armyworm,Low
+2025,Kharif,Rajasthan,Jaipur,Wheat,21.4,152.4,82.9,Aphids,Low
+2025,Rabi,Rajasthan,Jaipur,Wheat,36.3,85.6,61.2,Aphids,High
+2025,Zaid,Rajasthan,Jaipur,Wheat,22.3,193.5,45.6,Aphids,Low

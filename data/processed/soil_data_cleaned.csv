@@ -1,0 +1,76 @@
+state,district,soil_type,soil_texture,pH_min,pH_max,organic_matter_min,organic_matter_max,nitrogen_min,nitrogen_max,phosphorus_min,phosphorus_max,potassium_min,potassium_max,moisture_min,moisture_max
+punjab,amritsar,alluvial,sandy loam,6.5,8.5,0.5,2.0,0.05,0.2,15,40,100,200,10,20
+punjab,ludhiana,alluvial,silty loam,6.0,8.0,0.4,1.8,0.04,0.18,10,35,90,180,12,22
+punjab,jalandhar,alluvial,loam,6.2,7.8,0.6,1.9,0.05,0.2,12,38,95,190,11,21
+punjab,patiala,alluvial,sandy loam,6.3,8.2,0.5,1.7,0.04,0.16,14,40,100,195,9,19
+punjab,bathinda,loamy sand,sandy,6.0,8.5,0.3,1.5,0.03,0.15,10,30,80,170,8,18
+haryana,ambala,alluvial,loam,6.5,8.3,0.5,2.0,0.05,0.22,15,42,110,210,11,21
+haryana,hisar,alluvial,sandy loam,6.2,8.0,0.4,1.7,0.04,0.18,13,37,95,185,10,20
+haryana,panipat,alluvial,silty loam,6.3,8.1,0.45,1.8,0.045,0.19,14,39,100,190,10,22
+haryana,karnal,alluvial,loam,6.4,8.2,0.5,1.9,0.05,0.2,15,40,105,200,11,23
+haryana,rohtak,alluvial,sandy loam,6.1,7.9,0.4,1.6,0.035,0.17,12,35,90,175,9,19
+uttar pradesh,lucknow,alluvial,silty loam,6.2,8.4,0.5,2.0,0.05,0.22,14,42,100,210,10,21
+uttar pradesh,kanpur,alluvial,loam,6.3,8.3,0.45,1.9,0.045,0.2,13,40,95,200,11,22
+uttar pradesh,varanasi,alluvial,sandy loam,6.1,8.2,0.4,1.7,0.04,0.18,12,38,90,190,9,20
+uttar pradesh,agra,alluvial,silty loam,6.0,8.0,0.35,1.6,0.035,0.17,10,35,85,175,8,19
+uttar pradesh,meerut,alluvial,loam,6.2,8.1,0.45,1.8,0.045,0.19,12,37,90,185,10,21
+bihar,patna,alluvial,sandy loam,6.0,8.3,0.4,1.8,0.04,0.2,13,40,95,195,9,21
+bihar,gaya,red and lateritic,loam,5.5,7.5,0.3,1.5,0.03,0.16,10,35,80,175,8,18
+bihar,bhagalpur,alluvial,silty loam,6.1,8.2,0.4,1.7,0.04,0.18,12,38,90,185,9,20
+bihar,muzaffarpur,alluvial,sandy loam,6.0,8.0,0.35,1.6,0.035,0.17,10,35,85,175,8,19
+bihar,darbhanga,alluvial,loam,6.1,8.1,0.4,1.7,0.04,0.18,12,38,90,185,9,20
+maharashtra,pune,black,clay loam,6.5,8.5,0.6,2.2,0.06,0.25,18,45,110,220,10,22
+maharashtra,nagpur,black,clay loam,6.3,8.3,0.55,2.0,0.05,0.22,15,42,105,210,9,21
+maharashtra,nashik,black,loam,6.2,8.2,0.5,1.9,0.045,0.2,13,40,100,200,8,20
+maharashtra,aurangabad,black,silty loam,6.1,8.1,0.45,1.8,0.04,0.18,12,38,95,190,7,19
+maharashtra,kolhapur,red and lateritic,sandy loam,5.8,7.8,0.35,1.6,0.035,0.17,10,35,85,175,6,18
+madhya pradesh,bhopal,black,loam,6.4,8.4,0.5,2.0,0.05,0.22,15,42,100,210,9,21
+madhya pradesh,indore,black,clay loam,6.3,8.3,0.55,2.1,0.055,0.23,16,43,105,215,10,22
+madhya pradesh,gwalior,black,loam,6.2,8.2,0.5,1.9,0.045,0.2,13,40,100,200,8,20
+madhya pradesh,jabalpur,red and lateritic,loam,5.7,7.7,0.35,1.5,0.035,0.15,10,35,85,170,7,18
+madhya pradesh,ujjain,black,silty loam,6.3,8.3,0.5,1.9,0.045,0.2,13,40,100,200,9,21
+rajasthan,jaipur,arid,loamy sand,7.5,9.0,0.2,1.0,0.02,0.1,5,25,60,120,5,15
+rajasthan,jodhpur,arid,sandy loam,7.0,8.8,0.15,0.8,0.015,0.08,4,20,50,110,4,14
+rajasthan,udaipur,red and lateritic,loam,6.0,7.5,0.3,1.2,0.025,0.12,7,30,70,130,6,16
+rajasthan,ajmer,arid,silty loam,7.2,8.7,0.18,0.9,0.02,0.1,5,25,60,120,5,15
+rajasthan,kota,red and lateritic,sandy loam,6.5,8.0,0.25,1.1,0.03,0.14,8,32,75,135,6,16
+gujarat,ahmedabad,alluvial,sandy loam,6.4,8.2,0.4,1.7,0.04,0.18,12,38,90,185,9,20
+gujarat,surat,alluvial,loam,6.3,8.1,0.35,1.6,0.035,0.17,10,35,85,175,8,19
+gujarat,rajkot,alluvial,silty loam,6.2,8.0,0.3,1.5,0.03,0.15,9,32,80,170,7,18
+gujarat,vadodara,alluvial,loam,6.3,8.1,0.35,1.6,0.035,0.17,10,35,85,175,8,19
+gujarat,bhavnagar,alluvial,sandy loam,6.4,8.3,0.4,1.7,0.04,0.18,12,38,90,185,9,20
+west bengal,kolkata,alluvial,silty loam,6.0,7.8,0.4,1.5,0.035,0.17,10,35,85,175,8,18
+west bengal,howrah,alluvial,loam,6.1,7.9,0.35,1.6,0.03,0.15,9,30,80,170,7,17
+west bengal,durgapur,alluvial,sandy loam,6.2,8.0,0.4,1.7,0.04,0.18,12,38,90,185,9,19
+west bengal,siliguri,alluvial,loam,6.1,7.8,0.35,1.5,0.035,0.16,10,33,85,180,8,18
+west bengal,asansol,alluvial,silty loam,6.2,7.9,0.4,1.6,0.04,0.17,11,35,90,185,9,19
+odisha,bhubaneswar,alluvial,sandy loam,6.1,8.1,0.4,1.8,0.04,0.2,13,40,95,190,9,21
+odisha,cuttack,alluvial,loam,6.0,7.9,0.35,1.6,0.035,0.17,10,35,85,175,8,19
+odisha,rourkela,red and lateritic,silty loam,5.8,7.5,0.3,1.4,0.03,0.14,8,30,75,160,7,17
+odisha,puri,alluvial,loam,6.2,8.2,0.4,1.8,0.04,0.2,12,40,90,190,9,21
+odisha,sambalpur,red and lateritic,sandy loam,5.7,7.4,0.3,1.3,0.025,0.13,7,28,70,150,6,16
+tamil nadu,chennai,red and lateritic,loam,5.5,7.0,0.3,1.2,0.025,0.12,8,30,70,150,6,16
+tamil nadu,madurai,red and lateritic,sandy loam,5.4,6.8,0.25,1.1,0.02,0.1,7,28,65,140,5,15
+tamil nadu,coimbatore,red and lateritic,loam,5.6,7.2,0.3,1.3,0.025,0.13,8,32,70,155,6,16
+tamil nadu,salem,red and lateritic,silty loam,5.5,7.1,0.28,1.25,0.02,0.11,7,30,68,150,6,16
+tamil nadu,tirunelveli,red and lateritic,loam,5.4,7.0,0.25,1.2,0.02,0.1,7,28,65,145,5,15
+andhra pradesh,visakhapatnam,red and lateritic,sandy loam,5.6,7.3,0.3,1.3,0.025,0.13,8,30,70,150,6,16
+andhra pradesh,vijayawada,alluvial,loam,6.2,8.1,0.4,1.7,0.04,0.18,12,38,90,185,8,20
+andhra pradesh,guntur,alluvial,silty loam,6.3,8.2,0.45,1.8,0.045,0.19,13,40,95,190,9,21
+andhra pradesh,kurnool,red and lateritic,sandy loam,5.5,7.2,0.3,1.2,0.025,0.12,7,28,65,140,5,15
+andhra pradesh,tirupati,alluvial,loam,6.1,8.0,0.4,1.6,0.04,0.17,11,37,90,180,8,20
+karnataka,bengaluru,red and lateritic,loam,5.8,7.5,0.35,1.5,0.03,0.14,8,30,70,150,6,16
+karnataka,mysuru,red and lateritic,sandy loam,5.7,7.4,0.3,1.3,0.025,0.12,7,28,65,140,5,15
+karnataka,hubli,black,clay loam,6.4,8.4,0.5,2.0,0.05,0.22,14,42,100,210,9,21
+karnataka,mangalore,red and lateritic,silty loam,5.7,7.5,0.3,1.4,0.03,0.13,8,30,70,150,6,16
+karnataka,belagavi,black,loam,6.3,8.2,0.45,1.9,0.045,0.2,13,40,95,195,8,20
+kerala,thiruvananthapuram,laterite,sandy loam,5.2,6.8,0.25,1.1,0.02,0.1,7,28,65,140,5,15
+kerala,kochi,laterite,loam,5.3,7.0,0.3,1.2,0.025,0.12,8,30,70,150,6,16
+kerala,kozhikode,laterite,silty loam,5.2,6.9,0.28,1.15,0.02,0.11,7,29,68,145,5,15
+kerala,thrissur,laterite,sandy loam,5.3,7.1,0.3,1.2,0.025,0.12,8,30,70,150,6,16
+kerala,alappuzha,laterite,loam,5.2,6.8,0.25,1.1,0.02,0.1,7,28,65,140,5,15
+telangana,hyderabad,red and lateritic,loam,5.7,7.5,0.3,1.4,0.03,0.13,8,30,70,150,6,16
+telangana,warangal,red and lateritic,sandy loam,5.6,7.4,0.28,1.3,0.025,0.12,7,28,65,140,5,15
+telangana,nizamabad,red and lateritic,loam,5.7,7.5,0.3,1.4,0.03,0.13,8,30,70,150,6,16
+telangana,karimnagar,red and lateritic,silty loam,5.6,7.3,0.28,1.2,0.025,0.11,7,27,65,140,5,15
+telangana,khammam,red and lateritic,sandy loam,5.5,7.2,0.25,1.1,0.02,0.1,7,27,60,135,5,14

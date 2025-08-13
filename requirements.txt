@@ -1,0 +1,20 @@
+pandas>=1.5.3
+numpy
+sqlalchemy
+python-dotenv
+flask
+flask-cors
+pytest
+matplotlib
+psycopg2-binary  # for PostgreSQL (if using PostgreSQL)
+mysql-connector-python  # if you want MySQL support later
+alembic  # for DB migrations (optional but recommended)
+pyyaml>=6.0
+rapidfuzz>=3.0.0
+loguru
+duckdb
+dask[dataframe]
+dask[distributed]
+psutil
+polars
+tqdm

@@ -1,0 +1,45 @@
+Loaded schema keys: dict_keys(['dimensions', 'facts'])
+Found 12 dimension definitions
+Found 5 fact definitions
+
+Processing dimension: crop_dim
+Dimension crop_dim saved to D:\Summer internship Python\crop_advisory_system\data\star_schema\crop_dim.csv
+
+Processing dimension: crop_additional_dim
+Dimension crop_additional_dim saved to D:\Summer internship Python\crop_advisory_system\data\star_schema\crop_additional_dim.csv
+
+Processing dimension: soil_dim
+Dimension soil_dim saved to D:\Summer internship Python\crop_advisory_system\data\star_schema\soil_dim.csv
+
+Processing dimension: weather_dim
+Dimension weather_dim saved to D:\Summer internship Python\crop_advisory_system\data\star_schema\weather_dim.csv
+
+Processing dimension: water_dim
+Dimension water_dim saved to D:\Summer internship Python\crop_advisory_system\data\star_schema\water_dim.csv
+
+Processing dimension: market_demand_dim
+Dimension market_demand_dim saved to D:\Summer internship Python\crop_advisory_system\data\star_schema\market_demand_dim.csv
+
+Processing dimension: pest_incidence_dim
+Dimension pest_incidence_dim saved to D:\Summer internship Python\crop_advisory_system\data\star_schema\pest_incidence_dim.csv
+
+Processing dimension: infrastructure_dim
+Dimension infrastructure_dim saved to D:\Summer internship Python\crop_advisory_system\data\star_schema\infrastructure_dim.csv
+
+Processing dimension: farming_mode_dim
+Dimension farming_mode_dim saved to D:\Summer internship Python\crop_advisory_system\data\star_schema\farming_mode_dim.csv
+
+Processing dimension: location_dim
+Using fallback file for location_dim: D:\Summer internship Python\crop_advisory_system\data\star_schema\location_dim.csv
+
+Processing dimension: season_dim
+Dimension season_dim saved to D:\Summer internship Python\crop_advisory_system\data\star_schema\season_dim.csv
+
+Processing dimension: time_dim
+Using fallback file for time_dim: D:\Summer internship Python\crop_advisory_system\data\star_schema\time_dim.csv
+
+Processing fact: crop_production_fact
+Fact 'crop_production_fact' joined with 'crop_dim' - Match Rate: 87.01%
+Warning: 4150 unmatched rows in fact 'crop_production_fact' for dimension 'crop_dim'
+Fact 'crop_production_fact' joined with 'crop_additional_dim' - Match Rate: 100.00%
+Fact 'crop_production_fact' joined with 'soil_dim' - Match Rate: 100.00%

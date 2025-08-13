@@ -1,0 +1,76 @@
+location_dim_id,state,district
+1,punjab,amritsar
+2,punjab,ludhiana
+3,punjab,jalandhar
+4,punjab,patiala
+5,punjab,bathinda
+6,haryana,ambala
+7,haryana,hisar
+8,haryana,panipat
+9,haryana,karnal
+10,haryana,rohtak
+11,uttar pradesh,lucknow
+12,uttar pradesh,kanpur
+13,uttar pradesh,varanasi
+14,uttar pradesh,agra
+15,uttar pradesh,meerut
+16,bihar,patna
+17,bihar,gaya
+18,bihar,bhagalpur
+19,bihar,muzaffarpur
+20,bihar,darbhanga
+21,maharashtra,pune
+22,maharashtra,nagpur
+23,maharashtra,nashik
+24,maharashtra,aurangabad
+25,maharashtra,kolhapur
+26,madhya pradesh,bhopal
+27,madhya pradesh,indore
+28,madhya pradesh,gwalior
+29,madhya pradesh,jabalpur
+30,madhya pradesh,ujjain
+31,rajasthan,jaipur
+32,rajasthan,jodhpur
+33,rajasthan,udaipur
+34,rajasthan,ajmer
+35,rajasthan,kota
+36,gujarat,ahmedabad
+37,gujarat,surat
+38,gujarat,rajkot
+39,gujarat,vadodara
+40,gujarat,bhavnagar
+41,west bengal,kolkata
+42,west bengal,howrah
+43,west bengal,durgapur
+44,west bengal,siliguri
+45,west bengal,asansol
+46,odisha,bhubaneswar
+47,odisha,cuttack
+48,odisha,rourkela
+49,odisha,puri
+50,odisha,sambalpur
+51,tamil nadu,chennai
+52,tamil nadu,madurai
+53,tamil nadu,coimbatore
+54,tamil nadu,salem
+55,tamil nadu,tirunelveli
+56,andhra pradesh,visakhapatnam
+57,andhra pradesh,vijayawada
+58,andhra pradesh,guntur
+59,andhra pradesh,kurnool
+60,andhra pradesh,tirupati
+61,karnataka,bengaluru
+62,karnataka,mysuru
+63,karnataka,hubli
+64,karnataka,mangalore
+65,karnataka,belagavi
+66,kerala,thiruvananthapuram
+67,kerala,kochi
+68,kerala,kozhikode
+69,kerala,thrissur
+70,kerala,alappuzha
+71,telangana,hyderabad
+72,telangana,warangal
+73,telangana,nizamabad
+74,telangana,karimnagar
+75,telangana,khammam

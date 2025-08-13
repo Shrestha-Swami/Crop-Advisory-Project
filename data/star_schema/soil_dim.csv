@@ -1,0 +1,76 @@
+soil_dim_id,state,district,ph,organic_carbon,nitrogen,phosphorus,potassium
+1,punjab,amritsar,,0.5,0.05,15.0,100.0
+2,punjab,ludhiana,,0.4,0.04,10.0,90.0
+3,punjab,jalandhar,,0.6,0.05,12.0,95.0
+4,punjab,patiala,,0.5,0.04,14.0,100.0
+5,punjab,bathinda,,0.3,0.03,10.0,80.0
+6,haryana,ambala,,0.5,0.05,15.0,110.0
+7,haryana,hisar,,0.4,0.04,13.0,95.0
+8,haryana,panipat,,0.45,0.045,14.0,100.0
+9,haryana,karnal,,0.5,0.05,15.0,105.0
+10,haryana,rohtak,,0.4,0.035,12.0,90.0
+11,uttar pradesh,lucknow,,0.5,0.05,14.0,100.0
+12,uttar pradesh,kanpur,,0.45,0.045,13.0,95.0
+13,uttar pradesh,varanasi,,0.4,0.04,12.0,90.0
+14,uttar pradesh,agra,,0.35,0.035,10.0,85.0
+15,uttar pradesh,meerut,,0.45,0.045,12.0,90.0
+16,bihar,patna,,0.4,0.04,13.0,95.0
+17,bihar,gaya,,0.3,0.03,10.0,80.0
+18,bihar,bhagalpur,,0.4,0.04,12.0,90.0
+19,bihar,muzaffarpur,,0.35,0.035,10.0,85.0
+20,bihar,darbhanga,,0.4,0.04,12.0,90.0
+21,maharashtra,pune,,0.6,0.06,18.0,110.0
+22,maharashtra,nagpur,,0.55,0.05,15.0,105.0
+23,maharashtra,nashik,,0.5,0.045,13.0,100.0
+24,maharashtra,aurangabad,,0.45,0.04,12.0,95.0
+25,maharashtra,kolhapur,,0.35,0.035,10.0,85.0
+26,madhya pradesh,bhopal,,0.5,0.05,15.0,100.0
+27,madhya pradesh,indore,,0.55,0.055,16.0,105.0
+28,madhya pradesh,gwalior,,0.5,0.045,13.0,100.0
+29,madhya pradesh,jabalpur,,0.35,0.035,10.0,85.0
+30,madhya pradesh,ujjain,,0.5,0.045,13.0,100.0
+31,rajasthan,jaipur,,0.2,0.02,5.0,60.0
+32,rajasthan,jodhpur,,0.15,0.015,4.0,50.0
+33,rajasthan,udaipur,,0.3,0.025,7.0,70.0
+34,rajasthan,ajmer,,0.18,0.02,5.0,60.0
+35,rajasthan,kota,,0.25,0.03,8.0,75.0
+36,gujarat,ahmedabad,,0.4,0.04,12.0,90.0
+37,gujarat,surat,,0.35,0.035,10.0,85.0
+38,gujarat,rajkot,,0.3,0.03,9.0,80.0
+39,gujarat,vadodara,,0.35,0.035,10.0,85.0
+40,gujarat,bhavnagar,,0.4,0.04,12.0,90.0
+41,west bengal,kolkata,,0.4,0.035,10.0,85.0
+42,west bengal,howrah,,0.35,0.03,9.0,80.0
+43,west bengal,durgapur,,0.4,0.04,12.0,90.0
+44,west bengal,siliguri,,0.35,0.035,10.0,85.0
+45,west bengal,asansol,,0.4,0.04,11.0,90.0
+46,odisha,bhubaneswar,,0.4,0.04,13.0,95.0
+47,odisha,cuttack,,0.35,0.035,10.0,85.0
+48,odisha,rourkela,,0.3,0.03,8.0,75.0
+49,odisha,puri,,0.4,0.04,12.0,90.0
+50,odisha,sambalpur,,0.3,0.025,7.0,70.0
+51,tamil nadu,chennai,,0.3,0.025,8.0,70.0
+52,tamil nadu,madurai,,0.25,0.02,7.0,65.0
+53,tamil nadu,coimbatore,,0.3,0.025,8.0,70.0
+54,tamil nadu,salem,,0.28,0.02,7.0,68.0
+55,tamil nadu,tirunelveli,,0.25,0.02,7.0,65.0
+56,andhra pradesh,visakhapatnam,,0.3,0.025,8.0,70.0
+57,andhra pradesh,vijayawada,,0.4,0.04,12.0,90.0
+58,andhra pradesh,guntur,,0.45,0.045,13.0,95.0
+59,andhra pradesh,kurnool,,0.3,0.025,7.0,65.0
+60,andhra pradesh,tirupati,,0.4,0.04,11.0,90.0
+61,karnataka,bengaluru,,0.35,0.03,8.0,70.0
+62,karnataka,mysuru,,0.3,0.025,7.0,65.0
+63,karnataka,hubli,,0.5,0.05,14.0,100.0
+64,karnataka,mangalore,,0.3,0.03,8.0,70.0
+65,karnataka,belagavi,,0.45,0.045,13.0,95.0
+66,kerala,thiruvananthapuram,,0.25,0.02,7.0,65.0
+67,kerala,kochi,,0.3,0.025,8.0,70.0
+68,kerala,kozhikode,,0.28,0.02,7.0,68.0
+69,kerala,thrissur,,0.3,0.025,8.0,70.0
+70,kerala,alappuzha,,0.25,0.02,7.0,65.0
+71,telangana,hyderabad,,0.3,0.03,8.0,70.0
+72,telangana,warangal,,0.28,0.025,7.0,65.0
+73,telangana,nizamabad,,0.3,0.03,8.0,70.0
+74,telangana,karimnagar,,0.28,0.025,7.0,65.0
+75,telangana,khammam,,0.25,0.02,7.0,60.0

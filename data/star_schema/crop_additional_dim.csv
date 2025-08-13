@@ -1,0 +1,16 @@
+crop_additional_dim_id,crop,fertilizer_type,pesticide_type
+1,wheat,120:60:40,loam
+2,rice,100:50:50,clay loam
+3,paddy,100:50:50,clay loam
+4,maize,120:60:40,sandy loam
+5,millets,60:40:20,sandy loam
+6,barley,60:30:20,loamy sand
+7,turmeric,150:100:100,loam
+8,jowar,100:50:50,sandy loam
+9,chillies,75:50:50,loam
+10,onion,80:40:40,loam
+11,soybean,30:60:30,clay loam
+12,groundnut,20:40:40,sandy loam
+13,cotton,90:45:45,black cotton soil
+14,sugarcane,250:125:125,loam
+15,pulses,20:40:20,sandy loam

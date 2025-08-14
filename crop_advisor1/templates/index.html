@@ -1,0 +1,766 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Crop Advisor - Suitability & Trends</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: sans-serif !important;
+      background-color: #f8f9fa;
+      margin: 0;
+      padding: 0;
+    }
+    .center-wrapper {
+      max-width: 700px;
+      margin: 40px auto;
+      text-align: left;
+      background: #ffffff;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    }
+    h2, h3 {
+      text-align: center;
+      font-family: fantasy;
+    }
+    .section {
+      margin-bottom: 25px;
+      padding: 20px;
+      border: 1px solid #ccc;
+      border-radius: 10px;
+      background: #fffaf0;
+    }
+    .trends-section {
+      background-color: #e8f0fe;
+      border: 1px solid #a3bde9;
+    }
+    label {
+      display: block;
+      margin: 10px 0 5px;
+      font-weight: 500;
+    }
+    input, select, button {
+      padding: 8px;
+      width: 100%;
+      max-width: 100%;
+      box-sizing: border-box;
+      border-radius: 5px;
+      border: 1px solid #aaa;
+      font-size: 16px;
+    }
+    table {
+      width: 100%;
+      margin-top: 10px;
+      border-collapse: collapse;
+    }
+    th, td {
+      padding: 8px;
+      text-align: left;
+      border: 1px solid #ddd;
+    }
+    .modeBtn {
+      margin-right: 30px;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 6px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+    .modeBtn[data-mode="Organic"] {
+      background-color: #d4edda;
+    }
+    .modeBtn[data-mode="Inorganic"] {
+      background-color: #d1ecf1;
+    }
+    .modeBtn[data-mode="Not Sure"] {
+      background-color: #fff3cd;
+    }
+    .modeBtn:hover {
+      opacity: 0.8;
+      background-color: sandybrown !important;
+    }
+    .modeBtn.selected {
+      box-shadow: 0 0 5px 2px rgba(0,0,0,0.2);
+      background-color: rgb(95, 89, 84);
+      color: white;
+    }
+    .btn-add {
+      background-color: #17a2b8;
+      color: white;
+      margin-top: 10px;
+      border: none;
+    }
+    .btn-add:hover {
+      background-color: #138496;
+    }
+  </style>
+</head>
+<body>
+
+<div class="center-wrapper">
+  <h2>Crop Suitability & Profitability Advisor</h2>
+
+  <form id="suitabilityForm">
+    <div class="section">
+      <h3>Farmer Details</h3>
+      <label>State:</label>
+      <select id="state"></select>
+
+      <label>District:</label>
+      <select id="district"></select>
+    </div>
+
+    <div class="section">
+      <h3>Farming Details</h3>
+      <label>Month / Season:</label>
+      <select id="season">
+        <option>Kharif</option>
+        <option>Rabi</option>
+        <option>Zaid</option>
+      </select>
+
+      <label>Available Land (acres):</label>
+      <input type="number" id="land" required min="0">
+
+      <label>Irrigation Available?</label>
+      <select id="irrigation">
+        <option value="yes">Yes</option>
+        <option value="no">No</option>
+      </select>
+
+      <label>Soil Type:</label>
+      <select id="soilType"></select>
+
+      <label>Mode of Farming:</label>
+      <div>
+        <button type="button" class="modeBtn" data-mode="Organic">Organic</button>
+        <button type="button" class="modeBtn" data-mode="Inorganic">Inorganic</button>
+        <button type="button" class="modeBtn" data-mode="Not Sure">Not Sure</button>
+      </div>
+      <input type="hidden" id="mode" value="Not Sure">
+    </div>
+
+    <div class="section">
+      <h3>Seed Information</h3>
+      <table id="cropTable">
+        <thead>
+          <tr><th>Crop Name</th><th>Seed Weight (kg)</th><th>Remove</th></tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+      <button id="addCropBtn" type="button" class="btn-add">+ Add Another Crop</button>
+    </div>
+
+    <div class="section">
+      <h3>Market Details</h3>
+      <label>Distance to Market (km):</label>
+      <input type="number" id="marketDistance" min="0">
+      <label>Own Transport?</label>
+      <select id="transport">
+        <option value="yes">Yes</option>
+        <option value="no">No</option>
+      </select>
+    </div>
+
+    <button type="submit">Submit</button>
+  </form>
+
+  <div class="section trends-section" style="margin-top: 20px;">
+    <h2>Historical Trends Viewer</h2>
+    <form id="trendForm">
+      <label>Select Crops:</label>
+      <select id="trendsCrops" multiple>
+        <option>Wheat</option><option>Maize</option><option>Paddy</option>
+        <option>Soybean</option><option>Barley</option>
+      </select>
+      <label>State:</label><select id="trendState"></select>
+      <label>District:</label><select id="trendDistrict"></select>
+      <label>Start Year:</label><input type="number" value="2015" id="startYear">
+      <label>End Year:</label><input type="number" value="2025" id="endYear">
+      <label><input type="checkbox"> Show Price Trends</label>
+      <label><input type="checkbox"> Show Yield Trends</label>
+      <label><input type="checkbox"> Rainfall vs Yield</label>
+      <label><input type="checkbox"> Profitability Trends</label>
+      <button type="submit">Submit</button>
+    </form>
+  </div>
+</div>
+
+<script>
+  let stateDistrictData = [];      // [{name:"Rajasthan", districts:["Jaipur",...]}]
+  let cropsList = [];              // ["Wheat","Maize",...]
+  let currentMode = "Not Sure";
+
+  document.addEventListener('DOMContentLoaded', async () => {
+    // Load State-Districts
+    await fetch('/api/state-districts')
+      .then(res => res.json())
+      .then(data => {
+        stateDistrictData = data.states || [];
+        const stateSel = document.getElementById('state');
+        stateSel.innerHTML = stateDistrictData.map(s => `<option value="${s.name}">${s.name}</option>`).join('');
+        updateDistricts(); // Set initial
+      })
+      .catch(err => console.error('Error loading states:', err));
+
+    // Load soils
+    await fetch('/api/soils')
+      .then(res => res.json())
+      .then(data => {
+        const soils = data.soils || [];
+        const soilSel = document.getElementById('soilType');
+        soilSel.innerHTML = soils.map(t => `<option>${t}</option>`).join('');
+      })
+      .catch(err => console.error('Error loading soils:', err));
+
+    // Load crops
+    await fetch('/api/crops')
+      .then(res => res.json())
+      .then(data => {
+        cropsList = data.crops || [];
+      })
+      .catch(err => console.error('Error loading crops:', err));
+
+    // Add events
+    document.getElementById('state').addEventListener('change', updateDistricts);
+    document.querySelectorAll('.modeBtn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.modeBtn').forEach(b => b.classList.remove('selected'));
+        btn.classList.add('selected');
+        currentMode = btn.getAttribute('data-mode');
+        document.getElementById('mode').value = currentMode;
+      });
+    });
+
+    document.getElementById('addCropBtn').addEventListener('click', (e) => {
+      e.preventDefault();
+      addCropRow();
+    });
+
+    document.getElementById('suitabilityForm').addEventListener('submit', onSubmitSuitability);
+    document.getElementById('trendForm').addEventListener('submit', onSubmitTrends);
+  });
+
+  function updateDistricts() {
+    const stateSel = document.getElementById('state');
+    const districtSel = document.getElementById('district');
+    const selectedState = stateSel.value;
+    const record = stateDistrictData.find(s => s.name === selectedState);
+    const districts = record ? record.districts : [];
+    districtSel.innerHTML = districts.map(d => `<option>${d}</option>`).join('');
+    // Also set trendState & trendDistrict with same data (if you want)
+    const trendState = document.getElementById('trendState');
+    const trendDistrict = document.getElementById('trendDistrict');
+    trendState.innerHTML = stateDistrictData.map(s => `<option>${s.name}</option>`).join('');
+    const recTrend = stateDistrictData.find(s => s.name === trendState.value) || stateDistrictData[0];
+    trendDistrict.innerHTML = (recTrend ? recTrend.districts : []).map(d => `<option>${d}</option>`).join('');
+    trendState.addEventListener('change', () => {
+      const rec = stateDistrictData.find(s => s.name === trendState.value);
+      trendDistrict.innerHTML = (rec ? rec.districts : []).map(d => `<option>${d}</option>`).join('');
+    });
+  }
+
+  function addCropRow() {
+    const tbody = document.querySelector('#cropTable tbody');
+    const row = document.createElement('tr');
+    row.innerHTML = `
+      <td>
+        <select class="cropName">
+          ${ (cropsList.length > 0)
+              ? cropsList.map(c => `<option>${c}</option>`).join('')
+              : '<option>Wheat</option><option>Maize</option><option>Paddy</option>' }
+        </select>
+      </td>
+      <td><input type="number" class="seedWeight" required min="0"></td>
+      <td><button type="button" class="removeBtn">X</button></td>
+    `;
+    tbody.appendChild(row);
+
+    // attach remove handler
+    row.querySelector('.removeBtn').addEventListener('click', () => {
+      row.remove();
+    });
+  }
+
+  function validateFormValues() {
+    const land = parseFloat(document.getElementById('land').value);
+    const marketDistance = parseFloat(document.getElementById('marketDistance').value || 0);
+
+    if (isNaN(land) || land < 0) {
+      alert("❗ Please enter a valid non-negative land value.");
+      return false;
+    }
+    if (isNaN(marketDistance) || marketDistance < 0) {
+      alert("📍 Please enter a valid non-negative value for Distance to Market.");
+      return false;
+    }
+
+    let totalSeeds = 0;
+    const seedInputs = document.querySelectorAll('.seedWeight');
+    for (const el of seedInputs) {
+      const val = parseFloat(el.value);
+      if (isNaN(val) || val < 0) {
+        alert("⚠️ Seed weight cannot be negative or empty.");
+        return false;
+      }
+      totalSeeds += val;
+    }
+    if (totalSeeds > land * 100) {
+      alert('⚠️ Total seed input exceeds expected usage based on available land. Please adjust.');
+      return false;
+    }
+
+    return true;
+  }
+
+  async function onSubmitSuitability(e) {
+    e.preventDefault();
+
+    if (!validateFormValues()) return;
+
+    const state = document.getElementById('state').value;
+    const district = document.getElementById('district').value;
+    const season = document.getElementById('season').value;
+    const land = parseFloat(document.getElementById('land').value);
+    const irrigation = document.getElementById('irrigation').value;
+    const soilType = document.getElementById('soilType').value;
+    const marketDistance = parseFloat(document.getElementById('marketDistance').value || 0);
+    const transport = document.getElementById('transport').value;
+    const mode = document.getElementById('mode').value;
+
+    // Warnings (as per your original code)
+    if (irrigation === 'no') alert('💧 Irrigation not available. Some crops may not be suitable.');
+    if (season === 'Kharif') alert('🐛 Pest/Disease warning: High pest risk in Kharif season. Precaution recommended.');
+
+    const crops = [];
+    document.querySelectorAll('#cropTable tbody tr').forEach(tr => {
+      const name = tr.querySelector('.cropName')?.value || '';
+      const seedWeight = parseFloat(tr.querySelector('.seedWeight')?.value || 0);
+      crops.push({ name, seedWeight });
+    });
+
+    try {
+      const res = await fetch('/api/submit-suitability', {
+        method: 'POST',
+        headers: {'Content-Type': 'application/json'},
+        body: JSON.stringify({
+          state, district, season, land, irrigation, soilType, mode,
+          marketDistance, transport, crops
+        })
+      });
+      const data = await res.json();
+      if (data.ok) {
+        alert("✅ " + data.message);
+      } else {
+        alert("❌ " + (data.message || "Submission failed"));
+      }
+    } catch (err) {
+      console.error(err);
+      alert("❌ Server error");
+    }
+  }
+
+  async function onSubmitTrends(e) {
+    e.preventDefault();
+    // Example: gather some fields
+    const selectedCrops = Array.from(document.getElementById('trendsCrops').selectedOptions).map(o => o.value);
+    const state = document.getElementById('trendState').value;
+    const district = document.getElementById('trendDistrict').value;
+    const startYear = parseInt(document.getElementById('startYear').value, 10);
+    const endYear = parseInt(document.getElementById('endYear').value, 10);
+
+    try {
+      const res = await fetch('/api/submit-trends', {
+        method: 'POST',
+        headers: {'Content-Type': 'application/json'},
+        body: JSON.stringify({ selectedCrops, state, district, startYear, endYear })
+      });
+      const data = await res.json();
+      if (data.ok) {
+        alert("📊 " + data.message);
+      } else {
+        alert("❌ " + (data.message || "Trends submit failed"));
+      }
+    } catch (err) {
+      console.error(err);
+      alert("❌ Server error");
+    }
+  }
+</script>
+
+</body>
+</html>
+
+
+<!-- 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Crop Advisor - Suitability & Trends</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: sans-serif !important;
+      background-color: #f8f9fa;
+      margin: 0;
+      padding: 0;
+    }
+    .center-wrapper {
+      max-width: 700px;
+      margin: 40px auto;
+      text-align: left;
+      background: #ffffff;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    }
+    h2, h3 {
+      text-align: center;
+      font-family: fantasy;
+    }
+    .section {
+      margin-bottom: 25px;
+      padding: 20px;
+      border: 1px solid #ccc;
+      border-radius: 10px;
+      background: #fffaf0;
+    }
+    .trends-section {
+      background-color: #e8f0fe;
+      border: 1px solid #a3bde9;
+    }
+    label {
+      display: block;
+      margin: 10px 0 5px;
+      font-weight: 500;
+    }
+    input, select, button {
+      padding: 8px;
+      width: 100%;
+      max-width: 100%;
+      box-sizing: border-box;
+      border-radius: 5px;
+      border: 1px solid #aaa;
+      font-size: 16px;
+    }
+    table {
+      width: 100%;
+      margin-top: 10px;
+      border-collapse: collapse;
+    }
+    th, td {
+      padding: 8px;
+      text-align: left;
+      border: 1px solid #ddd;
+    }
+    .modeBtn {
+      margin-right: 30px;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 6px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+    .modeBtn[data-mode="Organic"] {
+      background-color: #d4edda;
+    }
+    .modeBtn[data-mode="Inorganic"] {
+      background-color: #d1ecf1;
+    }
+    .modeBtn[data-mode="Not Sure"] {
+      background-color: #fff3cd;
+    }
+    .modeBtn:hover {
+      opacity: 0.8;
+      background-color: sandybrown !important;
+    }
+    .modeBtn.selected {
+      box-shadow: 0 0 5px 2px rgba(0,0,0,0.2);
+      background-color: rgb(95, 89, 84);
+      color: white;
+    }
+    .btn-add {
+      background-color: #17a2b8;
+      color: white;
+      margin-top: 10px;
+      border: none;
+    }
+    .btn-add:hover {
+      background-color: #138496;
+    }
+  </style>
+</head>
+<body> -->
+
+<!-- Language Selection -->
+<!-- <div style="text-align:center; margin-top: 15px;">
+  <label for="langSelect"><strong>Select Language:</strong></label>
+  <select id="langSelect">
+    <option value="en">English</option>
+    <option value="hi">Hindi</option>
+    <option value="mr">Marathi</option>
+    <option value="gu">Gujarati</option>
+  </select>
+</div>
+
+<div class="center-wrapper">
+  <h2>Crop Suitability & Profitability Advisor</h2>
+
+  <form id="suitabilityForm">
+    <div class="section">
+      <h3>Farmer Details</h3>
+      <label>State:</label>
+      <select id="state"></select>
+
+      <label>District:</label>
+      <select id="district"></select>
+    </div>
+
+    <div class="section">
+      <h3>Farming Details</h3>
+      <label>Month / Season:</label>
+      <select id="season">
+        <option>Kharif</option>
+        <option>Rabi</option>
+        <option>Zaid</option>
+      </select>
+
+      <label>Available Land (acres):</label>
+      <input type="number" id="land" required min="0">
+
+      <label>Irrigation Available?</label>
+      <select id="irrigation">
+        <option value="yes">Yes</option>
+        <option value="no">No</option>
+      </select>
+
+      <label>Soil Type:</label>
+      <select id="soilType"></select>
+
+      <label>Mode of Farming:</label>
+      <div>
+        <button type="button" class="modeBtn" data-mode="Organic">Organic</button>
+        <button type="button" class="modeBtn" data-mode="Inorganic">Inorganic</button>
+        <button type="button" class="modeBtn" data-mode="Not Sure">Not Sure</button>
+      </div>
+      <input type="hidden" id="mode" value="Not Sure">
+    </div>
+
+    <div class="section">
+      <h3>Seed Information</h3>
+      <table id="cropTable">
+        <thead>
+          <tr><th>Crop Name</th><th>Seed Weight (kg)</th><th>Remove</th></tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+      <button id="addCropBtn" type="button" class="btn-add">+ Add Another Crop</button>
+    </div>
+
+    <div class="section">
+      <h3>Market Details</h3>
+      <label>Distance to Market (km):</label>
+      <input type="number" id="marketDistance" min="0">
+      <label>Own Transport?</label>
+      <select id="transport">
+        <option value="yes">Yes</option>
+        <option value="no">No</option>
+      </select>
+    </div>
+
+    <button type="submit">Submit</button>
+  </form>
+
+  <div class="section trends-section" style="margin-top: 20px;">
+    <h2>Historical Trends Viewer</h2>
+    <form id="trendForm">
+      <label>Select Crops:</label>
+      <select id="trendsCrops" multiple>
+        <option>Wheat</option><option>Maize</option><option>Paddy</option>
+        <option>Soybean</option><option>Barley</option>
+      </select>
+      <label>State:</label><select id="trendState"></select>
+      <label>District:</label><select id="trendDistrict"></select>
+      <label>Start Year:</label><input type="number" value="2015" id="startYear">
+      <label>End Year:</label><input type="number" value="2025" id="endYear">
+      <label><input type="checkbox"> Show Price Trends</label>
+      <label><input type="checkbox"> Show Yield Trends</label>
+      <label><input type="checkbox"> Rainfall vs Yield</label>
+      <label><input type="checkbox"> Profitability Trends</label>
+      <button type="submit">Submit</button>
+    </form>
+  </div>
+</div> -->
+<!-- 
+<script>
+  let stateDistrictData = [];
+  let cropsList = [];
+  let currentMode = "Not Sure";
+
+  document.addEventListener('DOMContentLoaded', async () => {
+    await fetch('/api/state-districts')
+      .then(res => res.json())
+      .then(data => {
+        stateDistrictData = data.states || [];
+        const stateSel = document.getElementById('state');
+        stateSel.innerHTML = stateDistrictData.map(s => `<option value="${s.name}">${s.name}</option>`).join('');
+        updateDistricts();
+      });
+
+    await fetch('/api/soils')
+      .then(res => res.json())
+      .then(data => {
+        const soils = data.soils || [];
+        document.getElementById('soilType').innerHTML = soils.map(t => `<option>${t}</option>`).join('');
+      });
+
+    await fetch('/api/crops')
+      .then(res => res.json())
+      .then(data => {
+        cropsList = data.crops || [];
+      });
+
+    document.getElementById('state').addEventListener('change', updateDistricts);
+
+    document.querySelectorAll('.modeBtn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.modeBtn').forEach(b => b.classList.remove('selected'));
+        btn.classList.add('selected');
+        currentMode = btn.getAttribute('data-mode');
+        document.getElementById('mode').value = currentMode;
+      });
+    });
+
+    document.getElementById('addCropBtn').addEventListener('click', e => {
+      e.preventDefault();
+      addCropRow();
+    });
+
+    document.getElementById('suitabilityForm').addEventListener('submit', onSubmitSuitability);
+    document.getElementById('trendForm').addEventListener('submit', onSubmitTrends);
+  });
+
+  function updateDistricts() {
+    const stateSel = document.getElementById('state');
+    const districtSel = document.getElementById('district');
+    const selectedState = stateSel.value;
+    const record = stateDistrictData.find(s => s.name === selectedState);
+    const districts = record ? record.districts : [];
+    districtSel.innerHTML = districts.map(d => `<option>${d}</option>`).join('');
+
+    const trendState = document.getElementById('trendState');
+    const trendDistrict = document.getElementById('trendDistrict');
+    trendState.innerHTML = stateDistrictData.map(s => `<option>${s.name}</option>`).join('');
+    const recTrend = stateDistrictData.find(s => s.name === trendState.value) || stateDistrictData[0];
+    trendDistrict.innerHTML = (recTrend ? recTrend.districts : []).map(d => `<option>${d}</option>`).join('');
+    trendState.addEventListener('change', () => {
+      const rec = stateDistrictData.find(s => s.name === trendState.value);
+      trendDistrict.innerHTML = (rec ? rec.districts : []).map(d => `<option>${d}</option>`).join('');
+    });
+  }
+
+  function addCropRow() {
+    const tbody = document.querySelector('#cropTable tbody');
+    const row = document.createElement('tr');
+    row.innerHTML = `
+      <td>
+        <select class="cropName">
+          ${(cropsList.length > 0) ? cropsList.map(c => `<option>${c}</option>`).join('') : '<option>Wheat</option><option>Maize</option><option>Paddy</option>'}
+        </select>
+      </td>
+      <td><input type="number" class="seedWeight" required min="0"></td>
+      <td><button type="button" class="removeBtn">X</button></td>
+    `;
+    tbody.appendChild(row);
+    row.querySelector('.removeBtn').addEventListener('click', () => row.remove());
+  }
+
+  async function onSubmitSuitability(e) {
+    e.preventDefault();
+    const state = document.getElementById('state').value;
+    const district = document.getElementById('district').value;
+    const season = document.getElementById('season').value;
+    const land = parseFloat(document.getElementById('land').value);
+    const irrigation = document.getElementById('irrigation').value;
+    const soilType = document.getElementById('soilType').value;
+    const marketDistance = parseFloat(document.getElementById('marketDistance').value || 0);
+    const transport = document.getElementById('transport').value;
+    const mode = document.getElementById('mode').value;
+
+    const crops = [];
+    document.querySelectorAll('#cropTable tbody tr').forEach(tr => {
+      const name = tr.querySelector('.cropName')?.value || '';
+      const seedWeight = parseFloat(tr.querySelector('.seedWeight')?.value || 0);
+      crops.push({ name, seedWeight });
+    });
+
+    const res = await fetch('/api/submit-suitability', {
+      method: 'POST',
+      headers: {'Content-Type': 'application/json'},
+      body: JSON.stringify({
+        state, district, season, land, irrigation, soilType, mode,
+        marketDistance, transport, crops
+      })
+    });
+    const data = await res.json();
+    alert(data.ok ? "✅ " + data.message : "❌ " + (data.message || "Failed"));
+  }
+
+  async function onSubmitTrends(e) {
+    e.preventDefault();
+    const selectedCrops = Array.from(document.getElementById('trendsCrops').selectedOptions).map(o => o.value);
+    const state = document.getElementById('trendState').value;
+    const district = document.getElementById('trendDistrict').value;
+    const startYear = parseInt(document.getElementById('startYear').value, 10);
+    const endYear = parseInt(document.getElementById('endYear').value, 10);
+
+    const res = await fetch('/api/submit-trends', {
+      method: 'POST',
+      headers: {'Content-Type': 'application/json'},
+      body: JSON.stringify({ selectedCrops, state, district, startYear, endYear })
+    });
+    const data = await res.json();
+    alert(data.ok ? "📊 " + data.message : "❌ " + (data.message || "Failed"));
+  }
+
+  // --- Auto Translate ---
+  document.getElementById('langSelect').addEventListener('change', async function () {
+    const targetLang = this.value;
+    const allTextEls = document.querySelectorAll('h1, h2, h3, label, button, option, p, th, td');
+
+    for (let el of allTextEls) {
+      const originalText = el.getAttribute('data-original') || el.textContent.trim();
+      if (!el.getAttribute('data-original')) {
+        el.setAttribute('data-original', originalText);
+      }
+      try {
+        const res = await fetch('/api/translate', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ text: originalText, target: targetLang })
+        });
+        const data = await res.json();
+        if (data.ok) {
+          el.textContent = data.translated_text;
+        }
+      } catch (err) {
+        console.error('Translation failed:', err);
+      }
+    }
+  });
+</script>
+
+</body>
+</html> -->
+
+
